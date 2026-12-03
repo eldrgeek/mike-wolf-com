@@ -4,7 +4,7 @@
 "public": 213,
 "team_only": 506
 },
-"generated": "2026-12-02T18:21:00Z",
+"generated": "2026-12-03T09:35:30Z",
 "works": [
 {
 "date": "2026-11-18",
@@ -61,7 +61,7 @@
 "state": "live",
 "story": "Nightly refresh of the songs page and public Artifact Gallery",
 "title": "Artifact Gallery",
-"updated": "2026-12-01",
+"updated": "2026-12-02",
 "url": "https://soma-artifact-gallery.netlify.app",
 "where": "Netlify"
 },
@@ -122,7 +122,7 @@
 "state": "down",
 "story": "A read-only public view of the Studio Lot, the spatial map of all of Mike's work, republished every hour; it probes down because the lot.mike-wolf.com DNS is still pending, and the same page is live at studio-lot.netlify.app.",
 "title": "Studio Lot",
-"updated": "2026-12-02",
+"updated": "2026-12-03",
 "url": "https://lot.mike-wolf.com",
 "where": "Netlify"
 },
@@ -430,7 +430,7 @@
 "state": "live",
 "story": "Where SOMA Studio apps such as VideoMaker and the Puppet Script table read run straight from their Puppet descriptions.",
 "title": "SOMA Puppet Runtime",
-"updated": "2026-11-17",
+"updated": "2026-12-02",
 "url": "https://soma-forge.netlify.app",
 "where": "Netlify"
 },
@@ -508,7 +508,7 @@
 "state": "down",
 "story": "The CDN that serves soma-assist-core, the shared guide and feedback widget that SOMA sites load; it has no home page of its own, which is why the probe reports it down.",
 "title": "Soma Guide",
-"updated": "2026-11-17",
+"updated": "2026-12-02",
 "url": "https://soma-guide.netlify.app",
 "where": "Netlify"
 },
@@ -1494,7 +1494,7 @@
 "state": "live",
 "story": "Soma-speech: the voice is the app builder's setting, not a menu for the person dictating — soma-speech.netlify.app",
 "title": "SOMA Speech",
-"updated": "2026-12-01",
+"updated": "2026-12-02",
 "url": "https://soma-speech.netlify.app",
 "where": "Netlify"
 },
@@ -1765,7 +1765,7 @@
 "state": "live",
 "story": "Mike-wolf.com",
 "title": "Legends of Basketball — visitor tour",
-"updated": "2026-12-01",
+"updated": "2026-12-02",
 "url": "https://mike-wolf.com",
 "where": "mike-wolf.com"
 },
@@ -2012,7 +2012,7 @@
 "state": "live",
 "story": "Root cause of \"magic link takes you to Legends\"",
 "title": "Front Row Theater",
-"updated": "2026-11-11",
+"updated": "2026-12-02",
 "url": "https://frontrowtheater.netlify.app",
 "where": "Netlify"
 },
