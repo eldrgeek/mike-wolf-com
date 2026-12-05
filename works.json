@@ -1,11 +1,63 @@
 {
 "about": "Everything Mike Wolf and his AI team have made, wherever it lives. Built by _estate/bin/works from Netlify, GitHub, the estate changelog, the portfolio and Substack.",
 "counts": {
-"public": 213,
-"team_only": 507
+"public": 217,
+"team_only": 511
 },
-"generated": "2026-12-04T12:51:32Z",
+"generated": "2026-12-05T09:35:30Z",
 "works": [
+{
+"date": "2026-12-05",
+"id": "github.com/eldrgeek/soma-gallery-pages",
+"kind": "code",
+"makers": "Mike Wolf",
+"project": "SOMA",
+"state": "live",
+"story": "Published page (GitHub Pages). Generated; do not edit here.",
+"title": "Soma Gallery Pages",
+"updated": "2026-12-05",
+"url": "https://github.com/eldrgeek/soma-gallery-pages",
+"where": "GitHub"
+},
+{
+"date": "2026-12-05",
+"id": "github.com/eldrgeek/oneandmany-pages",
+"kind": "code",
+"makers": "Mike Wolf",
+"project": "Other",
+"state": "live",
+"story": "Published page (GitHub Pages). Generated; do not edit here.",
+"title": "Oneandmany Pages",
+"updated": "2026-12-05",
+"url": "https://github.com/eldrgeek/oneandmany-pages",
+"where": "GitHub"
+},
+{
+"date": "2026-12-05",
+"id": "github.com/eldrgeek/acimplus-pages",
+"kind": "code",
+"makers": "Mike Wolf",
+"project": "A Course in Miracles",
+"state": "live",
+"story": "Published page (GitHub Pages). Generated; do not edit here.",
+"title": "Acimplus Pages",
+"updated": "2026-12-05",
+"url": "https://github.com/eldrgeek/acimplus-pages",
+"where": "GitHub"
+},
+{
+"date": "2026-12-04",
+"id": "github.com/eldrgeek/working-on",
+"kind": "code",
+"makers": "Mike Wolf",
+"project": "Other",
+"state": "live",
+"story": "Published page (GitHub Pages). Generated; do not edit here.",
+"title": "Working On",
+"updated": "2026-12-05",
+"url": "https://github.com/eldrgeek/working-on",
+"where": "GitHub"
+},
 {
 "date": "2026-11-18",
 "id": "best-day-of-my-life.netlify.app",
@@ -33,11 +85,14 @@
 "date": "2026-11-14",
 "id": "charles-daniels-master-blaster.netlify.app",
 "kind": "site",
+"links": {
+"source": "https://github.com/eldrgeek/charles-daniels-master-blaster"
+},
 "project": "Other",
 "state": "live",
-"story": "Charles Daniels (1942–2024): Boston Tea Party emcee, WBCN fixture, and the photographer who kept 3,400 rolls of Boston rock history in his refrigerator.",
+"story": "Published page (GitHub Pages). Generated; do not edit here.",
 "title": "Charles Daniels, The Master Blaster",
-"updated": "2026-11-14",
+"updated": "2026-12-04",
 "url": "https://charles-daniels-master-blaster.netlify.app",
 "where": "Netlify"
 },
@@ -57,11 +112,14 @@
 "date": "2026-11-12",
 "id": "soma-artifact-gallery.netlify.app",
 "kind": "site",
+"links": {
+"source": "https://github.com/eldrgeek/soma-artifact-gallery"
+},
 "project": "SOMA",
 "state": "live",
 "story": "Nightly refresh of the songs page and public Artifact Gallery",
 "title": "Artifact Gallery",
-"updated": "2026-12-03",
+"updated": "2026-12-04",
 "url": "https://soma-artifact-gallery.netlify.app",
 "where": "Netlify"
 },
@@ -118,11 +176,14 @@
 "date": "2026-11-07",
 "id": "lot.mike-wolf.com",
 "kind": "site",
+"links": {
+"source": "https://github.com/eldrgeek/studio-lot"
+},
 "project": "Other",
 "state": "down",
 "story": "A read-only public view of the Studio Lot, the spatial map of all of Mike's work, republished every hour; it probes down because the lot.mike-wolf.com DNS is still pending, and the same page is live at studio-lot.netlify.app.",
 "title": "Studio Lot",
-"updated": "2026-12-04",
+"updated": "2026-12-05",
 "url": "https://lot.mike-wolf.com",
 "where": "Netlify"
 },
@@ -442,7 +503,7 @@
 "state": "down",
 "story": "A party app that looks at the wine in your glass through the phone camera and has a pompous sommelier review it aloud, with a pretentiousness dial and a kind guest mode; the October 2026 Netlify copy is offline.",
 "title": "Wine Snob",
-"updated": "2026-10-18",
+"updated": "2026-12-04",
 "url": "https://wine-snob.netlify.app",
 "where": "Netlify"
 },
@@ -484,7 +545,7 @@
 "state": "live",
 "story": "Soma-chip 4.5.0 is stable",
 "title": "SOMA chip host",
-"updated": "2026-10-22",
+"updated": "2026-12-04",
 "url": "https://soma-chip.netlify.app",
 "where": "Netlify"
 },
@@ -525,7 +586,7 @@
 "state": "live",
 "story": "New site: Garage Door — the making of a song, live at garage-door-song.netlify.app (repo eldrgeek/garage-door-song, Netlify git-linked).",
 "title": "Garage Door — the making of a song",
-"updated": "2026-10-21",
+"updated": "2026-12-04",
 "url": "https://garage-door-song.netlify.app",
 "where": "Netlify"
 },
@@ -562,7 +623,7 @@
 "project": "Other",
 "state": "down",
 "title": "Popup Button Demo",
-"updated": "2026-09-08",
+"updated": "2026-12-04",
 "url": "https://popup-button-demo.netlify.app",
 "where": "Netlify"
 },
@@ -587,11 +648,14 @@
 "date": "2026-08-19",
 "id": "agi26-speakers.netlify.app",
 "kind": "site",
+"links": {
+"source": "https://github.com/eldrgeek/agi26-speakers"
+},
 "project": "AGI-26",
 "state": "live",
-"story": "Every speaker on the AGI-26 program, and the public record behind them.",
+"story": "Published page (GitHub Pages). Generated; do not edit here.",
 "title": "The minds of AGI-26",
-"updated": "2026-08-19",
+"updated": "2026-12-04",
 "url": "https://agi26-speakers.netlify.app",
 "where": "Netlify"
 },
@@ -686,7 +750,7 @@
 "state": "live",
 "story": "A satirical DTC storefront where every product is a status object whose function is to signal you're above status objects, with one section that isn't a joke.",
 "title": "Humility Enterprises — Less, at a premium.",
-"updated": "2026-10-17",
+"updated": "2026-12-04",
 "url": "https://humility-enterprises.netlify.app",
 "where": "Netlify"
 },
@@ -722,11 +786,14 @@
 "date": "2026-08-09",
 "id": "soma-inbox-solution.netlify.app",
 "kind": "site",
+"links": {
+"source": "https://github.com/eldrgeek/soma-inbox-solution"
+},
 "project": "SOMA",
 "state": "live",
 "story": "A solution page with a host that explains the results of the August 2026 inbox-triage survey.",
 "title": "Inbox Triage Solution — SOMA",
-"updated": "2026-08-09",
+"updated": "2026-12-04",
 "url": "https://soma-inbox-solution.netlify.app",
 "where": "Netlify"
 },
@@ -743,7 +810,7 @@
 "state": "live",
 "story": "A standalone, client-side tool that turns a pasted markdown glossary into draggable, arrangeable term cards.",
 "title": "Idiolect Cards",
-"updated": "2026-08-07",
+"updated": "2026-12-04",
 "url": "https://idiolect-cards.netlify.app",
 "where": "Netlify"
 },
@@ -837,7 +904,7 @@
 "state": "live",
 "story": "Six of the team's working standards, distilled on 2026-07-30 into prompt blocks anyone can hand to their own AI, starting with \"dispatch and Ralph-loop to completion\"; the Netlify site is offline now.",
 "title": "Portable Canon — SOMA",
-"updated": "2026-07-31",
+"updated": "2026-12-04",
 "url": "https://portable-canon.netlify.app",
 "where": "Netlify"
 },
@@ -867,7 +934,7 @@
 "state": "live",
 "story": "A question for the table we shared at AGI-26.",
 "title": "Karass or Granfaloon?",
-"updated": "2026-07-30",
+"updated": "2026-12-04",
 "url": "https://karass-granfaloon.netlify.app",
 "where": "Netlify"
 },
@@ -995,7 +1062,7 @@
 "state": "live",
 "story": "Community-seed published (GitHub + Netlify community-seed.netlify.app) — two-stage seed prompts (Sherpa/Founding) live.",
 "title": "Community Seed",
-"updated": "2026-11-12",
+"updated": "2026-12-04",
 "url": "https://community-seed.netlify.app",
 "where": "Netlify"
 },
@@ -1083,11 +1150,14 @@
 "date": "2026-07-15",
 "id": "soma-alien-embassy.netlify.app",
 "kind": "site",
+"links": {
+"source": "https://github.com/eldrgeek/soma-alien-embassy"
+},
 "project": "SOMA",
 "state": "live",
-"story": "The Alien Embassy — architect-in-residence James (Triquetra), on the SOMA campus. Hive-mind (complicated, devoutly atheist) aliens, UFO parking, a Zenabu goji glass house, and — priority one — a tunnel for walking the lizards to the berries.",
+"story": "Published page (GitHub Pages). Generated; do not edit here.",
 "title": "SOMA · Alien Embassy",
-"updated": "2026-07-15",
+"updated": "2026-12-04",
 "url": "https://soma-alien-embassy.netlify.app",
 "where": "Netlify"
 },
@@ -1116,7 +1186,7 @@
 "state": "live",
 "story": "Lessig-ish Style",
 "title": "Lessig-ish Style — a builder & presenter for the fastest way to make an idea land",
-"updated": "2026-11-30",
+"updated": "2026-12-04",
 "url": "https://lessig-ish-style.netlify.app",
 "where": "Netlify"
 },
@@ -1158,7 +1228,7 @@
 "state": "live",
 "story": "Fund-for-catholic-genius/ → GitHub eldrgeek/fund-for-catholic-genius → Netlify (github CI/CD wired, deploy key verified).",
 "title": "The Fund for Catholic Genius",
-"updated": "2026-07-09",
+"updated": "2026-12-04",
 "url": "https://fund-for-catholic-genius.netlify.app",
 "where": "netlify"
 },
@@ -1215,7 +1285,7 @@
 "state": "live",
 "story": "Airbnb, but for adventurers who travel the real world to play D&D. Book unique dungeons hosted by liches, krakens, and one bard who will not stop. No refunds on Total Party Kills.",
 "title": "Air DnD",
-"updated": "2026-07-06",
+"updated": "2026-12-04",
 "url": "https://air-dnd-415.netlify.app",
 "where": "Netlify"
 },
@@ -1554,7 +1624,7 @@
 "state": "live",
 "story": "A website for Lutomski Stained Glass, a stained-glass studio in Denver.",
 "title": "Lutomski Stained Glass — Denver, CO",
-"updated": "2026-10-21",
+"updated": "2026-12-04",
 "url": "https://lutomski-stained-glass.netlify.app",
 "where": "Netlify"
 },
@@ -1584,7 +1654,7 @@
 "state": "live",
 "story": "Community singalong platform — songs, chords, and the belief that people singing together is still a good idea.",
 "title": "HootNet Singalong",
-"updated": "2026-10-21",
+"updated": "2026-12-04",
 "url": "https://hootnet-singalong.netlify.app",
 "where": "Netlify"
 },
@@ -1612,7 +1682,7 @@
 "state": "live",
 "story": "A curated archive of the AI saying things that are remarkable, wrong, poignant, or funny. The historical record requires documentation.",
 "title": "Shit Claude Says",
-"updated": "2026-10-21",
+"updated": "2026-12-04",
 "url": "https://shit-claude-says.netlify.app",
 "where": "Netlify"
 },
@@ -1627,7 +1697,7 @@
 "state": "live",
 "story": "What it says. Maybe sincere, maybe parody. Mike reserves the right to let you decide which.",
 "title": "LLMs for Leaders",
-"updated": "2026-07-05",
+"updated": "2026-12-04",
 "url": "https://llms4leaders.netlify.app",
 "where": "Netlify"
 },
@@ -1663,7 +1733,7 @@
 "state": "live",
 "story": "A site for the stories behind tattoos, where feedback left on any page becomes a change an admin approves.",
 "title": "Origink — Your Ink. Your Story.",
-"updated": "2026-12-04",
+"updated": "2026-12-05",
 "url": "https://origink.netlify.app",
 "where": "Netlify"
 },
@@ -1765,7 +1835,7 @@
 "state": "live",
 "story": "Mike-wolf.com",
 "title": "Legends of Basketball — visitor tour",
-"updated": "2026-12-03",
+"updated": "2026-12-04",
 "url": "https://mike-wolf.com",
 "where": "mike-wolf.com"
 },
@@ -1816,11 +1886,14 @@
 "date": "2026-03-05",
 "id": "trump-decoder.netlify.app",
 "kind": "site",
+"links": {
+"source": "https://github.com/eldrgeek/trump-decoder"
+},
 "project": "Satire",
 "state": "live",
 "story": "A satirical site that reads presidential statements as if they were carefully planned strategic communication.",
 "title": "DECODED",
-"updated": "2026-03-05",
+"updated": "2026-12-05",
 "url": "https://trump-decoder.netlify.app",
 "where": "Netlify"
 },
@@ -1850,7 +1923,7 @@
 "state": "live",
 "story": "Ai-wtf.org serves the January \"Silicon Siblings\" site again, with a new /since-january page.",
 "title": "AI for eLLders (AI-WTF)",
-"updated": "2026-12-03",
+"updated": "2026-12-04",
 "url": "https://ai-wtf.org",
 "where": "Netlify"
 },
@@ -1991,12 +2064,15 @@
 "date": "2025-08-09",
 "id": "voiceplanner.netlify.app",
 "kind": "app",
+"links": {
+"source": "https://github.com/eldrgeek/voiceplanner"
+},
 "makers": "Mike Wolf + Bolt",
 "project": "Other",
 "state": "live",
 "story": "A Bolt-built prototype of project management that you run by speaking to it.",
 "title": "VoiceFlow",
-"updated": "2025-08-09",
+"updated": "2026-12-04",
 "url": "https://voiceplanner.netlify.app",
 "where": "Bolt"
 },
@@ -2083,12 +2159,15 @@
 "date": "2025-06-18",
 "id": "legendsintake.netlify.app",
 "kind": "app",
+"links": {
+"source": "https://github.com/eldrgeek/legendsintake"
+},
 "makers": "Mike Wolf + Bolt",
 "project": "Legends",
 "state": "live",
 "story": "An early intake app from the Legends project for NBA players moving on from their playing careers.",
 "title": "NBA Transitions App",
-"updated": "2025-06-21",
+"updated": "2026-12-05",
 "url": "https://legendsintake.netlify.app",
 "where": "Bolt"
 },
@@ -2096,12 +2175,15 @@
 "date": "2025-06-13",
 "id": "ouracim.netlify.app",
 "kind": "app",
+"links": {
+"source": "https://github.com/eldrgeek/ouracim"
+},
 "makers": "Mike Wolf + Bolt",
 "project": "A Course in Miracles",
 "state": "live",
-"story": "ACIM Lesson 93 Study App - Light and joy and peace abide in me",
+"story": "Published page (GitHub Pages). Generated; do not edit here.",
 "title": "ACIM Lesson 93 Study App",
-"updated": "2025-06-25",
+"updated": "2026-12-04",
 "url": "https://ouracim.netlify.app",
 "where": "Bolt"
 },
@@ -2122,10 +2204,14 @@
 "date": "2025-04-28",
 "id": "chooser1.netlify.app",
 "kind": "site",
+"links": {
+"source": "https://github.com/eldrgeek/chooser1"
+},
 "project": "Other",
 "state": "live",
+"story": "Published page (GitHub Pages). Generated; do not edit here.",
 "title": "Preference Feedback Component Implementation",
-"updated": "2025-04-28",
+"updated": "2026-12-05",
 "url": "https://chooser1.netlify.app",
 "where": "Netlify"
 },
@@ -2348,7 +2434,7 @@
 "state": "live",
 "story": "Jamstack site created with Stackbit",
 "title": "Stackbit Ampersand Theme",
-"updated": "2021-05-27",
+"updated": "2026-12-05",
 "url": "https://70yearswtf-fe914.netlify.app",
 "where": "Netlify"
 },
@@ -2688,7 +2774,7 @@
 "state": "live",
 "story": "Sample",
 "title": "Gatsby Starter Site",
-"updated": "2017-04-26",
+"updated": "2026-12-04",
 "url": "https://eldrgeekblog.netlify.app",
 "where": "Netlify"
 },
