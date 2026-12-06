@@ -4,7 +4,7 @@
 "public": 217,
 "team_only": 511
 },
-"generated": "2026-12-05T09:35:30Z",
+"generated": "2026-12-06T09:50:51Z",
 "works": [
 {
 "date": "2026-12-05",
@@ -54,7 +54,7 @@
 "state": "live",
 "story": "Published page (GitHub Pages). Generated; do not edit here.",
 "title": "Working On",
-"updated": "2026-12-05",
+"updated": "2026-12-06",
 "url": "https://github.com/eldrgeek/working-on",
 "where": "GitHub"
 },
@@ -183,7 +183,7 @@
 "state": "down",
 "story": "A read-only public view of the Studio Lot, the spatial map of all of Mike's work, republished every hour; it probes down because the lot.mike-wolf.com DNS is still pending, and the same page is live at studio-lot.netlify.app.",
 "title": "Studio Lot",
-"updated": "2026-12-05",
+"updated": "2026-12-06",
 "url": "https://lot.mike-wolf.com",
 "where": "Netlify"
 },
@@ -1835,7 +1835,7 @@
 "state": "live",
 "story": "Mike-wolf.com",
 "title": "Legends of Basketball — visitor tour",
-"updated": "2026-12-04",
+"updated": "2026-12-05",
 "url": "https://mike-wolf.com",
 "where": "mike-wolf.com"
 },
