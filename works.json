@@ -4,7 +4,7 @@
 "public": 217,
 "team_only": 511
 },
-"generated": "2026-12-08T09:35:38Z",
+"generated": "2026-12-09T09:37:25Z",
 "works": [
 {
 "date": "2026-12-05",
@@ -54,7 +54,7 @@
 "state": "live",
 "story": "Published page (GitHub Pages). Generated; do not edit here.",
 "title": "Working On",
-"updated": "2026-12-08",
+"updated": "2026-12-09",
 "url": "https://github.com/eldrgeek/working-on",
 "where": "GitHub"
 },
@@ -183,7 +183,7 @@
 "state": "down",
 "story": "A read-only public view of the Studio Lot, the spatial map of all of Mike's work, republished every hour; it probes down because the lot.mike-wolf.com DNS is still pending, and the same page is live at studio-lot.netlify.app.",
 "title": "Studio Lot",
-"updated": "2026-12-08",
+"updated": "2026-12-09",
 "url": "https://lot.mike-wolf.com",
 "where": "Netlify"
 },
@@ -328,7 +328,7 @@
 "id": "youtu.be/AdKHAQ1WBNU",
 "kind": "video",
 "project": "Songs & shows",
-"state": "live",
+"state": "down",
 "story": "Where Do Shapes Come From: a chamber folk with choir song about Michael Levin's work.",
 "title": "Where Do Shapes Come From (The Levin Songbook)",
 "url": "https://youtu.be/AdKHAQ1WBNU",
@@ -1733,7 +1733,7 @@
 "state": "live",
 "story": "A site for the stories behind tattoos, where feedback left on any page becomes a change an admin approves.",
 "title": "Origink — Your Ink. Your Story.",
-"updated": "2026-12-06",
+"updated": "2026-12-08",
 "url": "https://origink.netlify.app",
 "where": "Netlify"
 },
@@ -1835,7 +1835,7 @@
 "state": "live",
 "story": "Mike-wolf.com",
 "title": "Legends of Basketball — visitor tour",
-"updated": "2026-12-07",
+"updated": "2026-12-08",
 "url": "https://mike-wolf.com",
 "where": "mike-wolf.com"
 },
