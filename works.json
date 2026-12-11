@@ -4,7 +4,7 @@
 "public": 213,
 "team_only": 538
 },
-"generated": "2026-12-10T09:36:24Z",
+"generated": "2026-12-11T09:37:19Z",
 "works": [
 {
 "date": "2026-11-18",
@@ -68,7 +68,7 @@
 "state": "live",
 "story": "Nightly refresh of the songs page and public Artifact Gallery",
 "title": "Artifact Gallery",
-"updated": "2026-12-09",
+"updated": "2026-12-10",
 "url": "https://soma-artifact-gallery.netlify.app",
 "where": "Netlify"
 },
@@ -132,7 +132,7 @@
 "state": "down",
 "story": "A read-only public view of the Studio Lot, the spatial map of all of Mike's work, republished every hour; it probes down because the lot.mike-wolf.com DNS is still pending, and the same page is live at studio-lot.netlify.app.",
 "title": "Studio Lot",
-"updated": "2026-12-10",
+"updated": "2026-12-11",
 "url": "https://lot.mike-wolf.com",
 "where": "Netlify"
 },
@@ -199,7 +199,7 @@
 "id": "youtu.be/PDWGtsTAh9s",
 "kind": "video",
 "project": "Songs & shows",
-"state": "live",
+"state": "down",
 "story": "Tell Them Where, Not How: an Afrobeat funk song about Michael Levin's work.",
 "title": "Tell Them Where, Not How (a song about Michael Levin's work)",
 "url": "https://youtu.be/PDWGtsTAh9s",
@@ -335,7 +335,7 @@
 "id": "youtu.be/GDSkllOEEj4",
 "kind": "video",
 "project": "Songs & shows",
-"state": "live",
+"state": "down",
 "story": "Let the Numbers Sort Themselves: a electro swing and chiptune song about Michael Levin's work.",
 "title": "Let the Numbers Sort Themselves (The Levin Songbook)",
 "url": "https://youtu.be/GDSkllOEEj4",
@@ -357,7 +357,7 @@
 "id": "youtu.be/hf4NjQcVkIM",
 "kind": "video",
 "project": "Songs & shows",
-"state": "live",
+"state": "down",
 "story": "Come Back to the Body: a gospel soul song about Michael Levin's work.",
 "title": "Come Back to the Body (The Levin Songbook)",
 "url": "https://youtu.be/hf4NjQcVkIM",
@@ -1471,7 +1471,7 @@
 "state": "live",
 "story": "AI work now publishes as a route on minds-aligned.org, not a new subdomain — and the front door turned out to be one bare netlify deploy away from being replaced by a different site.",
 "title": "Minds Aligned",
-"updated": "2026-10-21",
+"updated": "2026-12-10",
 "url": "https://minds-aligned.org",
 "where": "Netlify"
 },
@@ -1679,10 +1679,10 @@
 "id": "origink.netlify.app",
 "kind": "site",
 "project": "Other",
-"state": "down",
+"state": "live",
 "story": "A site for the stories behind tattoos, where feedback left on any page becomes a change an admin approves.",
-"title": "Origink",
-"updated": "2026-12-08",
+"title": "Origink — Your Ink. Your Story.",
+"updated": "2026-12-10",
 "url": "https://origink.netlify.app",
 "where": "Netlify"
 },
@@ -1781,10 +1781,10 @@
 "source": "https://github.com/eldrgeek/mike-wolf-com"
 },
 "project": "Legends",
-"state": "down",
+"state": "live",
 "story": "Mike-wolf.com",
 "title": "Legends of Basketball — visitor tour",
-"updated": "2026-12-09",
+"updated": "2026-12-10",
 "url": "https://mike-wolf.com",
 "where": "mike-wolf.com"
 },
