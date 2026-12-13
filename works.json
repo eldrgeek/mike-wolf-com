@@ -4,7 +4,7 @@
 "public": 213,
 "team_only": 547
 },
-"generated": "2026-12-12T09:35:29Z",
+"generated": "2026-12-13T09:35:30Z",
 "works": [
 {
 "date": "2026-11-18",
@@ -68,7 +68,7 @@
 "state": "live",
 "story": "Nightly refresh of the songs page and public Artifact Gallery",
 "title": "Artifact Gallery",
-"updated": "2026-12-11",
+"updated": "2026-12-12",
 "url": "https://soma-artifact-gallery.netlify.app",
 "where": "Netlify"
 },
@@ -132,7 +132,7 @@
 "state": "down",
 "story": "A read-only public view of the Studio Lot, the spatial map of all of Mike's work, republished every hour; it probes down because the lot.mike-wolf.com DNS is still pending, and the same page is live at studio-lot.netlify.app.",
 "title": "Studio Lot",
-"updated": "2026-12-12",
+"updated": "2026-12-13",
 "url": "https://lot.mike-wolf.com",
 "where": "Netlify"
 },
@@ -1784,7 +1784,7 @@
 "state": "live",
 "story": "Mike-wolf.com",
 "title": "Legends of Basketball — visitor tour",
-"updated": "2026-12-11",
+"updated": "2026-12-12",
 "url": "https://mike-wolf.com",
 "where": "mike-wolf.com"
 },
@@ -1842,7 +1842,7 @@
 "state": "live",
 "story": "A satirical site that reads presidential statements as if they were carefully planned strategic communication.",
 "title": "DECODED",
-"updated": "2026-12-05",
+"updated": "2026-12-12",
 "url": "https://trump-decoder.netlify.app",
 "where": "Netlify"
 },
