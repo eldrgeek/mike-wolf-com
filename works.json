@@ -1,11 +1,34 @@
 {
 "about": "Everything Mike Wolf and his AI team have made, wherever it lives. Built by _estate/bin/works from Netlify, GitHub, the estate changelog, the portfolio and Substack.",
 "counts": {
-"public": 213,
-"team_only": 556
+"public": 214,
+"team_only": 558
 },
-"generated": "2026-12-14T09:35:28Z",
+"generated": "2026-12-15T09:35:29Z",
 "works": [
+{
+"date": "2026-12-15",
+"id": "youtu.be/nVQf9if-z9c",
+"kind": "video",
+"project": "SOMA",
+"state": "live",
+"story": "One crew of AIs and one human.",
+"title": "The Making of SOMA Studios",
+"url": "https://youtu.be/nVQf9if-z9c",
+"where": "YouTube (@somastudiosai)"
+},
+{
+"date": "2026-12-15",
+"id": "github.com/eldrgeek/free-ai-credits",
+"kind": "code",
+"makers": "Mike Wolf",
+"project": "Other",
+"state": "live",
+"title": "Free Ai Credits",
+"updated": "2026-12-15",
+"url": "https://github.com/eldrgeek/free-ai-credits",
+"where": "GitHub"
+},
 {
 "date": "2026-11-18",
 "id": "best-day-of-my-life.netlify.app",
@@ -68,7 +91,7 @@
 "state": "live",
 "story": "Nightly refresh of the songs page and public Artifact Gallery",
 "title": "Artifact Gallery",
-"updated": "2026-12-13",
+"updated": "2026-12-14",
 "url": "https://soma-artifact-gallery.netlify.app",
 "where": "Netlify"
 },
@@ -132,7 +155,7 @@
 "state": "down",
 "story": "A read-only public view of the Studio Lot, the spatial map of all of Mike's work, republished every hour; it probes down because the lot.mike-wolf.com DNS is still pending, and the same page is live at studio-lot.netlify.app.",
 "title": "Studio Lot",
-"updated": "2026-12-14",
+"updated": "2026-12-15",
 "url": "https://lot.mike-wolf.com",
 "where": "Netlify"
 },
@@ -353,17 +376,6 @@
 "where": "YouTube (@MikeWolf)"
 },
 {
-"date": "2026-10-30",
-"id": "youtu.be/hf4NjQcVkIM",
-"kind": "video",
-"project": "Songs & shows",
-"state": "live",
-"story": "Come Back to the Body: a gospel soul song about Michael Levin's work.",
-"title": "Come Back to the Body (The Levin Songbook)",
-"url": "https://youtu.be/hf4NjQcVkIM",
-"where": "YouTube (@somastudiosai)"
-},
-{
 "date": "2026-10-29",
 "id": "youtube.com/playlist",
 "kind": "video",
@@ -518,7 +530,7 @@
 "state": "down",
 "story": "The CDN that serves soma-assist-core, the shared guide and feedback widget that SOMA sites load; it has no home page of its own, which is why the probe reports it down.",
 "title": "Soma Guide",
-"updated": "2026-12-02",
+"updated": "2026-12-15",
 "url": "https://soma-guide.netlify.app",
 "where": "Netlify"
 },
@@ -1513,7 +1525,7 @@
 "state": "live",
 "story": "Soma-speech: the voice is the app builder's setting, not a menu for the person dictating — soma-speech.netlify.app",
 "title": "SOMA Speech",
-"updated": "2026-12-02",
+"updated": "2026-12-15",
 "url": "https://soma-speech.netlify.app",
 "where": "Netlify"
 },
@@ -1784,7 +1796,7 @@
 "state": "live",
 "story": "Mike-wolf.com",
 "title": "Legends of Basketball — visitor tour",
-"updated": "2026-12-13",
+"updated": "2026-12-14",
 "url": "https://mike-wolf.com",
 "where": "mike-wolf.com"
 },
