@@ -2,9 +2,9 @@
 "about": "Everything Mike Wolf and his AI team have made, wherever it lives. Built by _estate/bin/works from Netlify, GitHub, the estate changelog, the portfolio and Substack.",
 "counts": {
 "public": 214,
-"team_only": 558
+"team_only": 577
 },
-"generated": "2026-12-15T09:35:29Z",
+"generated": "2026-12-16T09:35:29Z",
 "works": [
 {
 "date": "2026-12-15",
@@ -24,7 +24,8 @@
 "makers": "Mike Wolf",
 "project": "Other",
 "state": "live",
-"title": "Free Ai Credits",
+"story": "A public record of AI apps that give free credits on a schedule: how much, what the credits buy, the catches, and how good the output is.",
+"title": "Free AI Credits",
 "updated": "2026-12-15",
 "url": "https://github.com/eldrgeek/free-ai-credits",
 "where": "GitHub"
@@ -91,7 +92,7 @@
 "state": "live",
 "story": "Nightly refresh of the songs page and public Artifact Gallery",
 "title": "Artifact Gallery",
-"updated": "2026-12-14",
+"updated": "2026-12-15",
 "url": "https://soma-artifact-gallery.netlify.app",
 "where": "Netlify"
 },
@@ -155,7 +156,7 @@
 "state": "down",
 "story": "A read-only public view of the Studio Lot, the spatial map of all of Mike's work, republished every hour; it probes down because the lot.mike-wolf.com DNS is still pending, and the same page is live at studio-lot.netlify.app.",
 "title": "Studio Lot",
-"updated": "2026-12-15",
+"updated": "2026-12-16",
 "url": "https://lot.mike-wolf.com",
 "where": "Netlify"
 },
@@ -1796,7 +1797,7 @@
 "state": "live",
 "story": "Mike-wolf.com",
 "title": "Legends of Basketball — visitor tour",
-"updated": "2026-12-14",
+"updated": "2026-12-15",
 "url": "https://mike-wolf.com",
 "where": "mike-wolf.com"
 },
