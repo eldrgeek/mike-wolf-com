@@ -1,0 +1,13 @@
+# mike-wolf.com. Everything a visitor can reach from the menu is open to crawlers.
+# The paths below are working files that happen to sit in the same repository.
+User-agent: *
+Allow: /
+Disallow: /rebrand-2026/
+Disallow: /scripts/
+Disallow: /supabase/
+Disallow: /tests/
+Disallow: /netlify/
+Disallow: /CLAUDE.md
+Disallow: /AGENTS.md
+
+Sitemap: https://mike-wolf.com/sitemap.xml

@@ -29,13 +29,22 @@ test('trap 1: text that also appears in <head> matches only the body copy', () =
 });
 
 test('trap 1: <title> text is not a match, and occurrence picks among body copies', () => {
-  // <title>Mike's Songs &amp; Poems …</title>, then the nav link, then the <h1><em>.
+  // <title>Mike's Songs &amp; Poems …</title> is not copy; the <h1><em> is the one body copy.
+  // (The nav link said "Songs & Poems" too until the shared menu shortened it to "Songs".)
   const h = hits(songs, 'Songs & Poems');
-  assert.equal(h.length, 2);
-  const r = patch(songs, 'Songs & Poems', 'TEST WORDS', 1);
+  assert.equal(h.length, 1);
+  const r = patch(songs, 'Songs & Poems', 'TEST WORDS', 0);
   assert.ok(r.changed);
   assert.match(r.text, /<h1>Mike's <em>TEST WORDS<\/em><\/h1>/);
-  assert.match(r.text, /class="active">Songs &amp; Poems<\/a>/);
+  assert.match(r.text, /<title>Mike's Songs &amp; Poems/);
+
+  // Occurrence picks among body copies: two entries share this title (February 2 and January 31).
+  const title = 'My Not-Beautiful Not-Girlfriend';
+  assert.equal(hits(songs, title).length, 2);
+  const second = patch(songs, title, 'TEST WORDS', 1);
+  assert.ok(second.changed);
+  assert.equal(hits(second.text, title).length, 1);
+  assert.ok(second.text.indexOf('TEST WORDS') > second.text.indexOf(title));
 });
 
 test('trap 1: a short text node does not match inside longer sentences', () => {
