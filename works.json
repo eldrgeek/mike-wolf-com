@@ -2,9 +2,9 @@
 "about": "Everything Mike Wolf and his AI team have made, wherever it lives. Built by _estate/bin/works from Netlify, GitHub, the estate changelog, the portfolio and Substack.",
 "counts": {
 "public": 214,
-"team_only": 577
+"team_only": 580
 },
-"generated": "2026-12-16T09:35:29Z",
+"generated": "2026-12-17T09:35:30Z",
 "works": [
 {
 "date": "2026-12-15",
@@ -92,7 +92,7 @@
 "state": "live",
 "story": "Nightly refresh of the songs page and public Artifact Gallery",
 "title": "Artifact Gallery",
-"updated": "2026-12-15",
+"updated": "2026-12-16",
 "url": "https://soma-artifact-gallery.netlify.app",
 "where": "Netlify"
 },
@@ -156,7 +156,7 @@
 "state": "down",
 "story": "A read-only public view of the Studio Lot, the spatial map of all of Mike's work, republished every hour; it probes down because the lot.mike-wolf.com DNS is still pending, and the same page is live at studio-lot.netlify.app.",
 "title": "Studio Lot",
-"updated": "2026-12-16",
+"updated": "2026-12-17",
 "url": "https://lot.mike-wolf.com",
 "where": "Netlify"
 },
@@ -1797,7 +1797,7 @@
 "state": "live",
 "story": "Mike-wolf.com",
 "title": "Legends of Basketball — visitor tour",
-"updated": "2026-12-15",
+"updated": "2026-12-16",
 "url": "https://mike-wolf.com",
 "where": "mike-wolf.com"
 },
@@ -2050,7 +2050,7 @@
 "state": "live",
 "story": "Root cause of \"magic link takes you to Legends\"",
 "title": "Front Row Theater",
-"updated": "2026-12-03",
+"updated": "2026-12-16",
 "url": "https://frontrowtheater.netlify.app",
 "where": "Netlify"
 },
