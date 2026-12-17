@@ -7,6 +7,14 @@
 <meta name="description" content="A collection of websites, tools, and experiments built by Mike Wolf in collaboration with Dee (Claude) and the SOMA AI team — from philosophy sites to JTS parody products.">
 <meta property="og:title" content="Mike Wolf — Portfolio">
 <meta property="og:description" content="Sites, tools, and experiments built by Mike Wolf and the SOMA AI team.">
+<link rel="canonical" href="https://mike-wolf.com/portfolio.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mike-wolf.com/portfolio.html">
+<meta property="og:image" content="https://mike-wolf.com/img/mike-wolf-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portrait of Mike Wolf beside his name.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,300;0,7..72,400;0,7..72,500;0,7..72,700;1,7..72,300;1,7..72,400;1,7..72,500&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
@@ -28,9 +36,9 @@ window.SomaEditConfig = {
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
 :root{
   --bg:#faf8f4;--surface:#fff;--ink:#1a1a2e;--warm:#3d2c1e;
-  --copper:#b87333;--copper-light:rgba(184,115,51,0.06);--copper-border:rgba(184,115,51,0.15);
-  --teal:#2a9d8f;--teal-light:rgba(42,157,143,0.06);--teal-border:rgba(42,157,143,0.15);
-  --muted:#6b6b7b;--light:#9b9bab;--rule:rgba(26,26,46,0.08);
+  --copper:#b87333;--copper-text:#a04e12;--copper-light:rgba(184,115,51,0.06);--copper-border:rgba(184,115,51,0.15);
+  --teal:#2a9d8f;--teal-text:#1b6e62;--teal-light:rgba(42,157,143,0.06);--teal-border:rgba(42,157,143,0.15);
+  --muted:#6b6b7b;--light:#6b6b7b;--rule:rgba(26,26,46,0.08);
   --serif:'Literata',Georgia,serif;--sans:'Outfit',system-ui,sans-serif;--mono:'JetBrains Mono',monospace;
 }
 html{scroll-behavior:smooth;}
@@ -39,17 +47,17 @@ body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1
 .nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(250,248,244,0.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--rule);height:56px;display:flex;align-items:center;justify-content:center;gap:2.5rem;}
 .nav a{font-size:0.8rem;font-weight:500;color:var(--muted);text-decoration:none;letter-spacing:0.03em;transition:color 0.2s;}
 .nav a:hover{color:var(--ink);}
-.nav a.active{color:var(--copper);}
+.nav a.active{color:var(--copper-text);}
 
 .page{max-width:760px;margin:0 auto;padding:7rem 2rem 5rem;}
 .page p{font-family:var(--serif);font-size:1.05rem;color:var(--warm);line-height:1.9;margin-bottom:1.5rem;}
-.page p a{color:var(--teal);text-decoration:underline;text-decoration-color:rgba(42,157,143,0.3);text-underline-offset:3px;}
+.page p a{color:var(--teal-text);text-decoration:underline;text-decoration-color:rgba(42,157,143,0.3);text-underline-offset:3px;}
 .page p a:hover{text-decoration-color:var(--teal);}
 
 h1{font-family:var(--serif);font-size:clamp(2rem,5vw,3rem);font-weight:400;line-height:1.2;margin-bottom:1rem;}
 h1 em{font-style:italic;color:var(--copper);}
 h2{font-family:var(--serif);font-size:clamp(1.3rem,3vw,1.7rem);font-weight:400;line-height:1.3;margin-top:3.5rem;margin-bottom:0.4rem;color:var(--ink);}
-h3{font-family:var(--mono);font-size:0.65rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--copper);margin-top:3rem;margin-bottom:1rem;}
+h3{font-family:var(--mono);font-size:0.65rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--copper-text);margin-top:3rem;margin-bottom:1rem;}
 
 .section-intro{font-family:var(--serif);font-size:0.88rem;color:var(--muted);font-style:italic;margin-bottom:1.4rem;margin-top:0.3rem;line-height:1.6;}
 
@@ -60,13 +68,13 @@ h3{font-family:var(--mono);font-size:0.65rem;letter-spacing:0.25em;text-transfor
 .project-card.no-link{cursor:default;}
 .project-card.no-link:hover{border-color:var(--rule);transform:none;box-shadow:none;}
 .card-label{font-family:var(--mono);font-size:0.55rem;letter-spacing:0.18em;text-transform:uppercase;margin-bottom:0.6rem;display:block;}
-.card-label.copper{color:var(--copper);}.card-label.teal{color:var(--teal);}.card-label.muted{color:var(--light);}
+.card-label.copper{color:var(--copper-text);}.card-label.teal{color:var(--teal-text);}.card-label.muted{color:var(--light);}
 .project-card h4{font-family:var(--serif);font-size:1.05rem;font-weight:400;margin-bottom:0.3rem;}
 .project-card .card-desc{font-family:var(--sans);font-size:0.78rem;color:var(--muted);line-height:1.55;}
 
 /* Placeholder cards for owner-editable entries */
 .project-card.placeholder{border-style:dashed;border-color:var(--copper-border);background:var(--copper-light);}
-.project-card.placeholder h4{color:var(--copper);opacity:0.7;}
+.project-card.placeholder h4{color:var(--copper-text);opacity:0.7;}
 
 /* Editable hint visible only to owners */
 [data-owner-only]{display:none;}
@@ -74,7 +82,7 @@ h3{font-family:var(--mono);font-size:0.65rem;letter-spacing:0.25em;text-transfor
 hr.rule{border:none;border-top:1px solid var(--rule);margin:3rem 0;}
 
 footer{border-top:1px solid var(--rule);padding:2.5rem 2rem;text-align:center;margin-top:4rem;}
-.footer-text{font-family:var(--serif);font-size:0.75rem;color:var(--light);line-height:1.8;max-width:55ch;margin:0 auto;font-style:italic;}
+.footer-text{font-family:var(--serif);font-size:0.85rem;color:var(--light);line-height:1.8;max-width:55ch;margin:0 auto;font-style:italic;}
 
 .reveal{opacity:0;transform:translateY(16px);transition:opacity 0.6s ease-out,transform 0.6s ease-out;}
 .reveal.visible{opacity:1;transform:translateY(0);}
@@ -87,7 +95,7 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 2rem;text-align:center;ma
 .walk-poster img{display:block;width:100%;height:auto;}
 .walk-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:1.8rem;color:#fff;background:rgba(26,26,46,0.25);transition:background 0.2s;}
 .walk-poster:hover .walk-play{background:rgba(26,26,46,0.45);}
-.walk-meta .walk-label{font-family:var(--mono);font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--copper);display:block;margin-bottom:0.5rem;}
+.walk-meta .walk-label{font-family:var(--mono);font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--copper-text);display:block;margin-bottom:0.5rem;}
 .walk-meta h3{font-family:var(--serif);font-size:1.3rem;font-weight:400;margin-bottom:0.5rem;line-height:1.3;}
 .walk-meta h3 button{font:inherit;color:inherit;background:none;border:none;padding:0;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-color:var(--copper-border);text-underline-offset:3px;}
 .walk-meta h3 button:hover{text-decoration-color:var(--copper);}
@@ -110,13 +118,11 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 2rem;text-align:center;ma
 
 <nav class="nav">
   <a href="/">Home</a>
-  <a href="/#my-story">My Story</a>
-  <a href="/#mike">About Mike</a>
-  <a href="songs.html">Songs</a>
-  <a href="portfolio.html" class="active">Portfolio</a>
-  <a href="works.html">Works</a>
+  <a href="/portfolio.html" class="active">Portfolio</a>
+  <a href="/works.html">Works</a>
+  <a href="/songs.html">Songs</a>
   <a href="https://library.mike-wolf.com">Library</a>
-  <a href="/#contact">Say Hello</a>
+  <a href="/#contact">Say hello</a>
 </nav>
 
 <div class="page">
@@ -558,7 +564,7 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 2rem;text-align:center;ma
 
 </div>
 
-<p style="font-family:var(--mono);font-size:0.7rem;color:var(--light);margin-top:-1rem;">86 Bolt projects total. These 24 are the ones that shipped to a live URL. The rest are experiments, drafts, and things that probably shouldn't be public.</p>
+<p style="font-family:var(--mono);font-size:0.7rem;color:var(--light);margin-top:-1rem;">86 Bolt projects total. These 23 are the ones that shipped to a live URL. The rest are experiments, drafts, and things that probably shouldn't be public.</p>
 
 
 </div><!-- .page -->
