@@ -19,13 +19,13 @@ const songs = read('songs.html');
 const hits = (text, s) => visibleHits(text, flexible(s));
 
 test('trap 1: text that also appears in <head> matches only the body copy', () => {
-  // <meta name="description" content="I am Mike Wolf's website. …"> comes first.
+  // The sentence is also inside <meta name="description" content="… I am Mike Wolf's website. …">, which comes first.
   const h = hits(index, "I am Mike Wolf's website.");
   assert.equal(h.length, 1);
   assert.ok(h[0].index > index.indexOf('</head>'));
   const r = patch(index, "I am Mike Wolf's website.", 'TEST WORDS', 0);
   assert.ok(r.changed);
-  assert.match(r.text, /<meta name="description" content="I am Mike Wolf's website\./);
+  assert.match(r.text, /<meta name="description" content="[^"]*I am Mike Wolf's website\./);
 });
 
 test('trap 1: <title> text is not a match, and occurrence picks among body copies', () => {
