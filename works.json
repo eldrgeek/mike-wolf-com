@@ -2,9 +2,9 @@
 "about": "Everything Mike Wolf and his AI team have made, wherever it lives. Built by _estate/bin/works from Netlify, GitHub, the estate changelog, the portfolio and Substack.",
 "counts": {
 "public": 214,
-"team_only": 580
+"team_only": 591
 },
-"generated": "2026-12-17T23:25:34Z",
+"generated": "2026-12-18T09:35:24Z",
 "works": [
 {
 "date": "2026-12-15",
@@ -92,7 +92,7 @@
 "state": "live",
 "story": "Nightly refresh of the songs page and public Artifact Gallery",
 "title": "Artifact Gallery",
-"updated": "2026-12-16",
+"updated": "2026-12-17",
 "url": "https://soma-artifact-gallery.netlify.app",
 "where": "Netlify"
 },
@@ -156,7 +156,7 @@
 "state": "down",
 "story": "A read-only public view of the Studio Lot, the spatial map of all of Mike's work, republished every hour; it probes down because the lot.mike-wolf.com DNS is still pending, and the same page is live at studio-lot.netlify.app.",
 "title": "Studio Lot",
-"updated": "2026-12-17",
+"updated": "2026-12-18",
 "url": "https://lot.mike-wolf.com",
 "where": "Netlify"
 },
@@ -531,7 +531,7 @@
 "state": "down",
 "story": "The CDN that serves soma-assist-core, the shared guide and feedback widget that SOMA sites load; it has no home page of its own, which is why the probe reports it down.",
 "title": "Soma Guide",
-"updated": "2026-12-15",
+"updated": "2026-12-17",
 "url": "https://soma-guide.netlify.app",
 "where": "Netlify"
 },
@@ -1526,7 +1526,7 @@
 "state": "live",
 "story": "Soma-speech: the voice is the app builder's setting, not a menu for the person dictating — soma-speech.netlify.app",
 "title": "SOMA Speech",
-"updated": "2026-12-15",
+"updated": "2026-12-17",
 "url": "https://soma-speech.netlify.app",
 "where": "Netlify"
 },
@@ -1797,7 +1797,7 @@
 "state": "live",
 "story": "Mike-wolf.com",
 "title": "Legends of Basketball — visitor tour",
-"updated": "2026-12-16",
+"updated": "2026-12-17",
 "url": "https://mike-wolf.com",
 "where": "mike-wolf.com"
 },
