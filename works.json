@@ -1,11 +1,35 @@
 {
 "about": "Everything Mike Wolf and his AI team have made, wherever it lives. Built by _estate/bin/works from Netlify, GitHub, the estate changelog, the portfolio and Substack.",
 "counts": {
-"public": 214,
-"team_only": 591
+"public": 216,
+"team_only": 597
 },
-"generated": "2026-12-18T20:15:46Z",
+"generated": "2026-12-19T09:35:29Z",
 "works": [
+{
+"date": "2026-12-19",
+"id": "garden-night-jb.netlify.app",
+"kind": "site",
+"project": "Other",
+"state": "down",
+"title": "Garden Night Jb",
+"updated": "2026-12-19",
+"url": "https://garden-night-jb.netlify.app",
+"where": "Netlify"
+},
+{
+"date": "2026-12-19",
+"id": "github.com/eldrgeek/garden-night",
+"kind": "code",
+"makers": "Mike Wolf",
+"project": "Other",
+"state": "live",
+"story": "Garden Night: a gift reveal",
+"title": "Garden Night",
+"updated": "2026-12-19",
+"url": "https://github.com/eldrgeek/garden-night",
+"where": "GitHub"
+},
 {
 "date": "2026-12-15",
 "id": "youtu.be/nVQf9if-z9c",
@@ -92,7 +116,7 @@
 "state": "live",
 "story": "Nightly refresh of the songs page and public Artifact Gallery",
 "title": "Artifact Gallery",
-"updated": "2026-12-17",
+"updated": "2026-12-18",
 "url": "https://soma-artifact-gallery.netlify.app",
 "where": "Netlify"
 },
@@ -156,7 +180,7 @@
 "state": "down",
 "story": "A read-only public view of the Studio Lot, the spatial map of all of Mike's work, republished every hour; it probes down because the lot.mike-wolf.com DNS is still pending, and the same page is live at studio-lot.netlify.app.",
 "title": "Studio Lot",
-"updated": "2026-12-18",
+"updated": "2026-12-19",
 "url": "https://lot.mike-wolf.com",
 "where": "Netlify"
 },
@@ -507,7 +531,7 @@
 "state": "live",
 "story": "Soma-chip 4.5.0 is stable",
 "title": "SOMA chip host",
-"updated": "2026-12-04",
+"updated": "2026-12-18",
 "url": "https://soma-chip.netlify.app",
 "where": "Netlify"
 },
@@ -1797,7 +1821,7 @@
 "state": "live",
 "story": "Mike-wolf.com",
 "title": "Legends of Basketball — visitor tour",
-"updated": "2026-12-17",
+"updated": "2026-12-18",
 "url": "https://mike-wolf.com",
 "where": "mike-wolf.com"
 },
