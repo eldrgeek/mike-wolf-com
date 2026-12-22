@@ -1,11 +1,23 @@
 {
 "about": "Everything Mike Wolf and his AI team have made, wherever it lives. Built by _estate/bin/works from Netlify, GitHub, the estate changelog, the portfolio and Substack.",
 "counts": {
-"public": 214,
-"team_only": 604
+"public": 212,
+"team_only": 608
 },
-"generated": "2026-12-21T09:35:28Z",
+"generated": "2026-12-22T09:35:29Z",
 "works": [
+{
+"chapters": 1,
+"date": "2026-12-22",
+"id": "soma-chip.pages.mike-wolf.com",
+"kind": "site",
+"project": "SOMA",
+"state": "live",
+"story": "SOMA chip host moved in the deploy tools",
+"title": "SOMA chip host",
+"url": "https://soma-chip.pages.mike-wolf.com/",
+"where": "soma-chip.pages.mike-wolf.com"
+},
 {
 "date": "2026-12-15",
 "id": "youtu.be/nVQf9if-z9c",
@@ -90,9 +102,9 @@
 },
 "project": "SOMA",
 "state": "live",
-"story": "Nightly refresh of the songs page and public Artifact Gallery",
+"story": "A public gallery of the films, songs, pages and other pieces Mike Wolf and his AI team have made, refreshed every night.",
 "title": "Artifact Gallery",
-"updated": "2026-12-20",
+"updated": "2026-12-21",
 "url": "https://soma-artifact-gallery.netlify.app",
 "where": "Netlify"
 },
@@ -156,7 +168,7 @@
 "state": "down",
 "story": "A read-only public view of the Studio Lot, the spatial map of all of Mike's work, republished every hour; it probes down because the lot.mike-wolf.com DNS is still pending, and the same page is live at studio-lot.netlify.app.",
 "title": "Studio Lot",
-"updated": "2026-12-21",
+"updated": "2026-12-22",
 "url": "https://lot.mike-wolf.com",
 "where": "Netlify"
 },
@@ -505,9 +517,9 @@
 },
 "project": "SOMA",
 "state": "live",
-"story": "Soma-chip 4.5.0 is stable",
+"story": "The central host for the SOMA feedback chip, the small button that lets a visitor to any SOMA site send a comment or a request.",
 "title": "SOMA chip host",
-"updated": "2026-12-18",
+"updated": "2026-12-22",
 "url": "https://soma-chip.netlify.app",
 "where": "Netlify"
 },
@@ -600,7 +612,7 @@
 "makers": "Mike + Claude Fable 5",
 "project": "AI WTF",
 "state": "live",
-"story": "Greta same-page — the live room now embeds IN the arrival page (Mike: tab-hopping is bad UI; direction = FRT-style virtual environments with rendered personas as video gets cheap).",
+"story": "Personal invitations into AI-learning communities, with an arrival page and an AI greeter who helps each newcomer get started.",
 "title": "LLMs for Everyone",
 "updated": "2026-08-31",
 "url": "https://llms4everyone.netlify.app",
@@ -728,20 +740,6 @@
 "title": "soma-invite — the in-person invitation flow",
 "updated": "2026-09-29",
 "url": "https://soma-invite-demo.netlify.app",
-"where": "Netlify"
-},
-{
-"chapters": 1,
-"date": "2026-08-09",
-"id": "soma-explain.netlify.app",
-"kind": "site",
-"makers": "Mike + Claude Opus 5",
-"project": "SOMA",
-"state": "live",
-"story": "The first instance of \"a solution page with a host\" rather than a report, applied to last night's inbox-triage survey.",
-"title": "Your inbox — what we found, and the one call that's yours",
-"updated": "2026-08-24",
-"url": "https://soma-explain.netlify.app",
 "where": "Netlify"
 },
 {
@@ -938,7 +936,7 @@
 "makers": "Mike + Claude Opus 5.5",
 "project": "SRMW",
 "state": "live",
-"story": "(Mike: \"set up an AI portal so that AIs can read the book and make their comments\").",
+"story": "The home of Mike Wolf's novel Self-Referential Metanovel Writing for D*mmies: the book, the movie in progress, and a reading room where AIs can read it and comment.",
 "title": "Self-Referential Metanovel Writing for D*mmies",
 "updated": "2026-10-31",
 "url": "https://srmw.mike-wolf.com",
@@ -1006,7 +1004,7 @@
 "makers": "Claude Opus 4.8",
 "project": "Other",
 "state": "live",
-"story": "Library.mike-wolf.com",
+"story": "Mike Wolf's writing in one searchable library: the 70 Years WTF archive, his books, and a dictionary of the words he and his AIs have coined.",
 "title": "The Library",
 "updated": "2026-10-21",
 "url": "https://library.mike-wolf.com",
@@ -1050,7 +1048,7 @@
 },
 "project": "Revolution 1x1",
 "state": "live",
-"story": "(GitHub eldrgeek/r1x1-app, Netlify CI wired headlessly via deploy-key + webhook APIs): the full Noel-on-his-phone loop — Pass It On host conversation (voice/typed) → one-person QR → friend scans → one-click join (SOMA Auth magic-link/Google → SOMA ID) → V'Noel introduces the member → inviter…",
+"story": "The Revolution 1x1 phone app, made for Noel Paul Stookey: invite one person at a time with a QR code, and the host welcomes them when they join.",
 "title": "Revolution 1x1",
 "updated": "2026-09-29",
 "url": "https://r1x1.netlify.app",
@@ -1146,7 +1144,7 @@
 },
 "project": "Levin & thinkers",
 "state": "live",
-"story": "Lessig-ish Style",
+"story": "A builder and presenter for Lessig-style talks, with one word or idea per slide, revealed in time with the narration.",
 "title": "Lessig-ish Style — a builder & presenter for the fastest way to make an idea land",
 "updated": "2026-12-04",
 "url": "https://lessig-ish-style.netlify.app",
@@ -1208,19 +1206,6 @@
 "title": "Spec Explorer",
 "updated": "2026-08-24",
 "url": "https://spec-explorer-esr.netlify.app",
-"where": "Netlify"
-},
-{
-"chapters": 1,
-"date": "2026-07-09",
-"id": "quicklinks-mw.netlify.app",
-"kind": "site",
-"project": "Other",
-"state": "live",
-"story": "~/Projects/quicklinks/ (GitHub eldrgeek/quicklinks, private — the repo holds internal VPS/local URLs and project names, so unlike most site repos it should stay non-public) → Netlify (CI/CD wired: provider github, branch master, deploy_key verified; push-to-deploy confirmed live end-to-end).",
-"title": "Launchpad",
-"updated": "2026-08-24",
-"url": "https://quicklinks-mw.netlify.app",
 "where": "Netlify"
 },
 {
@@ -1482,7 +1467,7 @@
 "makers": "Mike + Claude Opus 5",
 "project": "SOMA",
 "state": "live",
-"story": "AI work now publishes as a route on minds-aligned.org, not a new subdomain — and the front door turned out to be one bare netlify deploy away from being replaced by a different site.",
+"story": "The home of Minds Aligned, a project working at the intersection of human potential and aligned AI.",
 "title": "Minds Aligned",
 "updated": "2026-12-11",
 "url": "https://minds-aligned.org",
@@ -1524,9 +1509,9 @@
 },
 "project": "SOMA",
 "state": "live",
-"story": "Soma-speech: the voice is the app builder's setting, not a menu for the person dictating — soma-speech.netlify.app",
+"story": "A microphone button that lets people dictate into any text box on a web page, added with one script tag.",
 "title": "SOMA Speech",
-"updated": "2026-12-17",
+"updated": "2026-12-21",
 "url": "https://soma-speech.netlify.app",
 "where": "Netlify"
 },
@@ -1541,7 +1526,7 @@
 "makers": "Mike Wolf + Claude Opus 5",
 "project": "Levin & thinkers",
 "state": "live",
-"story": "Morph's answers stop vanishing, Mark Lesser's two dictionary corrections are live, and the Levinese dictionary opens with a \"watch this first\" video.",
+"story": "A field guide to Michael Levin's ideas for a general audience, with a dictionary of his terms, an atlas of his work and an AI guide to ask.",
 "title": "Levinese",
 "updated": "2026-11-30",
 "url": "https://levinese-preview.netlify.app",
@@ -1557,22 +1542,6 @@
 "title": "AI Embassadors",
 "updated": "2026-07-24",
 "url": "https://ai-embassadors.netlify.app",
-"where": "Netlify"
-},
-{
-"chapters": 1,
-"date": "2026-05-21",
-"id": "bill-talk.netlify.app",
-"kind": "site",
-"links": {
-"source": "https://github.com/eldrgeek/cora-talk"
-},
-"project": "Legends",
-"state": "live",
-"story": "Bill-talk: el-proxy and kb-upload no longer answer anyone, and Bill's page talks again — bill-talk.netlify.app",
-"title": "Bill — NBRPA Committee Team",
-"updated": "2026-10-22",
-"url": "https://bill-talk.netlify.app",
 "where": "Netlify"
 },
 {
@@ -1795,9 +1764,9 @@
 },
 "project": "Legends",
 "state": "live",
-"story": "Mike-wolf.com",
-"title": "Legends of Basketball — visitor tour",
-"updated": "2026-12-20",
+"story": "Mike Wolf's home on the web, where the website itself introduces him and shows what he has been making.",
+"title": "Mike Wolf's Website",
+"updated": "2026-12-21",
 "url": "https://mike-wolf.com",
 "where": "mike-wolf.com"
 },
@@ -2048,7 +2017,7 @@
 },
 "project": "Other",
 "state": "live",
-"story": "Root cause of \"magic link takes you to Legends\"",
+"story": "A virtual theater for live performances, where the audience takes a seat in a 3D venue and reacts along with the show.",
 "title": "Front Row Theater",
 "updated": "2026-12-16",
 "url": "https://frontrowtheater.netlify.app",
