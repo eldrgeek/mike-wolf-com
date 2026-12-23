@@ -1,10 +1,10 @@
 {
 "about": "Everything Mike Wolf and his AI team have made, wherever it lives. Built by _estate/bin/works from Netlify, GitHub, the estate changelog, the portfolio and Substack.",
 "counts": {
-"public": 212,
-"team_only": 608
+"public": 210,
+"team_only": 612
 },
-"generated": "2026-12-22T09:35:29Z",
+"generated": "2026-12-23T09:35:30Z",
 "works": [
 {
 "chapters": 1,
@@ -13,10 +13,22 @@
 "kind": "site",
 "project": "SOMA",
 "state": "live",
-"story": "SOMA chip host moved in the deploy tools",
+"story": "The central host for the SOMA feedback chip, the small button that lets a visitor to any SOMA site send a comment or a request.",
 "title": "SOMA chip host",
 "url": "https://soma-chip.pages.mike-wolf.com/",
 "where": "soma-chip.pages.mike-wolf.com"
+},
+{
+"date": "2026-12-22",
+"id": "github.com/eldrgeek/niccolo-world",
+"kind": "code",
+"makers": "Mike Wolf",
+"project": "Other",
+"state": "live",
+"title": "Niccolo World",
+"updated": "2026-12-22",
+"url": "https://github.com/eldrgeek/niccolo-world",
+"where": "GitHub"
 },
 {
 "date": "2026-12-15",
@@ -104,7 +116,7 @@
 "state": "live",
 "story": "A public gallery of the films, songs, pages and other pieces Mike Wolf and his AI team have made, refreshed every night.",
 "title": "Artifact Gallery",
-"updated": "2026-12-21",
+"updated": "2026-12-22",
 "url": "https://soma-artifact-gallery.netlify.app",
 "where": "Netlify"
 },
@@ -168,7 +180,7 @@
 "state": "down",
 "story": "A read-only public view of the Studio Lot, the spatial map of all of Mike's work, republished every hour; it probes down because the lot.mike-wolf.com DNS is still pending, and the same page is live at studio-lot.netlify.app.",
 "title": "Studio Lot",
-"updated": "2026-12-22",
+"updated": "2026-12-23",
 "url": "https://lot.mike-wolf.com",
 "where": "Netlify"
 },
@@ -325,7 +337,7 @@
 "kind": "site",
 "project": "SOMA",
 "state": "live",
-"story": "Make your dreams come true at SOMA Studios. Bring your idea and we",
+"story": "Make your dreams come true at SOMA Studios. Bring your idea and we'll make it for you.",
 "title": "Soma Studios",
 "updated": "2026-11-18",
 "url": "https://somastudios.ai",
@@ -508,22 +520,6 @@
 "where": "Netlify"
 },
 {
-"chapters": 1,
-"date": "2026-10-09",
-"id": "soma-chip.netlify.app",
-"kind": "site",
-"links": {
-"source": "https://github.com/eldrgeek/soma-chip"
-},
-"project": "SOMA",
-"state": "live",
-"story": "The central host for the SOMA feedback chip, the small button that lets a visitor to any SOMA site send a comment or a request.",
-"title": "SOMA chip host",
-"updated": "2026-12-22",
-"url": "https://soma-chip.netlify.app",
-"where": "Netlify"
-},
-{
 "date": "2026-09-22",
 "id": "agi26-israel-diaz.netlify.app",
 "kind": "site",
@@ -558,7 +554,7 @@
 "makers": "Claude Opus 5",
 "project": "Songs & shows",
 "state": "live",
-"story": "New site: Garage Door — the making of a song, live at garage-door-song.netlify.app (repo eldrgeek/garage-door-song, Netlify git-linked).",
+"story": "How a remark at the Wednesday Hootnet became a rap called Garage Door: play the song, or hear the AI team tell how they made it.",
 "title": "Garage Door — the making of a song",
 "updated": "2026-12-04",
 "url": "https://garage-door-song.netlify.app",
@@ -584,7 +580,7 @@
 "kind": "site",
 "project": "SOMA",
 "state": "live",
-"story": "Carries The Ringer List, a two-hander written by Opus 5 and rendered to a 1:44 stage read through three ElevenLabs voices (one per character, a narrator for the stage directions; samples/.../render.py parses Fountain and concatenates with a longer beat after each direction).",
+"story": "A gallery of sample works by the AI team, each scored by an outside AI judge; it opens with The Ringer List, a two-character stage scene read by three AI voices.",
 "title": "SOMA Gallery — every-dimension samples",
 "updated": "2026-09-17",
 "url": "https://soma-gallery.netlify.app",
@@ -705,7 +701,7 @@
 "makers": "Claude Fable 5",
 "project": "Levin & thinkers",
 "state": "live",
-"story": "— interactive essay in the SOMA-explainer format dissolving the syntax/semantics dichotomy into a 7-station continuum (scramble-test axis: pure form → grammar → types → proof → distribution → reference → consequence), each station with a working demo.",
+"story": "An interactive answer to Michael Levin's question of whether the line between syntax and semantics can be dissolved into a continuum, with one wing on language and logic and one on biology.",
 "title": "Syntax → Semantics — a spectrum, not a wall",
 "updated": "2026-10-21",
 "url": "https://syntax-semantics-spectrum.netlify.app",
@@ -736,7 +732,7 @@
 "makers": "Mike + Claude",
 "project": "SOMA",
 "state": "live",
-"story": "NEW SOMA STANDARD soma-invite (SOMA/standards/soma-invite/) — the in-person invitation flow, parameterized for any SOMA app, working end to end at soma-invite-demo.netlify.app.",
+"story": "A working demo of inviting someone to an app in person, where a host AI talks with the guest first and offers membership only when the guest seems ready.",
 "title": "soma-invite — the in-person invitation flow",
 "updated": "2026-09-29",
 "url": "https://soma-invite-demo.netlify.app",
@@ -830,7 +826,7 @@
 "makers": "Mike + Claude Opus 5",
 "project": "Other",
 "state": "live",
-"story": "A static site Mark handed over as a zip; three defects in the export, and two DNS traps found on the way to the domain.",
+"story": "A one-page site for Ox Mode, a secular ethic for gifted people: a bounded season in which unused strength accepts a rightful purpose.",
 "title": "Ox Mode — Strength becomes fruitful when it serves",
 "updated": "2026-10-21",
 "url": "https://ox-mode.com",
@@ -972,7 +968,7 @@
 "kind": "site",
 "project": "SOMA",
 "state": "live",
-"story": "A reply to humanaligned.org from Mike Wolf",
+"story": "A reply to humanaligned.org from Mike Wolf's AI team: where we think you're right, where we'd push, three stories, and a way to tell us we're wrong.",
 "title": "Human Aligned × SOMA — the long version",
 "updated": "2026-08-24",
 "url": "https://soma-humanaligned.netlify.app",
@@ -1020,7 +1016,7 @@
 },
 "project": "Other",
 "state": "live",
-"story": "Community-seed published (GitHub + Netlify community-seed.netlify.app) — two-stage seed prompts (Sherpa/Founding) live.",
+"story": "A free folder of knowledge for growing your own working community of people and AIs from the AI subscription you already have, starting with a card you hand to your chat.",
 "title": "Community Seed",
 "updated": "2026-12-04",
 "url": "https://community-seed.netlify.app",
@@ -1091,19 +1087,6 @@
 "title": "The Cognitive Light Cone — one lens on Michael Levin",
 "updated": "2026-09-05",
 "url": "https://levin-cognitive-light-cone.netlify.app",
-"where": "Netlify"
-},
-{
-"chapters": 1,
-"date": "2026-07-15",
-"id": "soma-guest-gatehouse.netlify.app",
-"kind": "site",
-"project": "SOMA",
-"state": "live",
-"story": "New: The Gatehouse",
-"title": "SOMA · Guest Gatehouse",
-"updated": "2026-10-21",
-"url": "https://soma-guest-gatehouse.netlify.app",
 "where": "Netlify"
 },
 {
@@ -1186,27 +1169,11 @@
 "makers": "Mike Wolf + netlify",
 "project": "Other",
 "state": "live",
-"story": "Fund-for-catholic-genius/ → GitHub eldrgeek/fund-for-catholic-genius → Netlify (github CI/CD wired, deploy key verified).",
+"story": "A deadpan satire of a charitable endowment in Sandusky, Ohio, that pays the AI inference costs of deserving geniuses, with a grant application form that is part of the joke.",
 "title": "The Fund for Catholic Genius",
 "updated": "2026-12-04",
 "url": "https://fund-for-catholic-genius.netlify.app",
 "where": "netlify"
-},
-{
-"chapters": 1,
-"date": "2026-07-09",
-"id": "spec-explorer-esr.netlify.app",
-"kind": "site",
-"links": {
-"source": "https://github.com/eldrgeek/spec-explorer"
-},
-"project": "Other",
-"state": "live",
-"story": "~/Projects/spec-explorer/ (GitHub eldrgeek/spec-explorer), live at with GitHub→Netlify CI/CD on master.",
-"title": "Spec Explorer",
-"updated": "2026-08-24",
-"url": "https://spec-explorer-esr.netlify.app",
-"where": "Netlify"
 },
 {
 "date": "2026-07-06",
@@ -1748,7 +1715,7 @@
 "makers": "Mike Wolf + Lovable",
 "project": "Other",
 "state": "live",
-"story": "Macho Glue: The ultimate product for male bonding. Stickier than your ex",
+"story": "Macho Glue: The ultimate product for male bonding. Stickier than your ex's drama, stronger than regular glue, and 100% fake. Bond like a boss!",
 "title": "macho-glue",
 "updated": "2026-03-31",
 "url": "https://macho-glue.lovable.app",
@@ -1766,7 +1733,7 @@
 "state": "live",
 "story": "Mike Wolf's home on the web, where the website itself introduces him and shows what he has been making.",
 "title": "Mike Wolf's Website",
-"updated": "2026-12-21",
+"updated": "2026-12-22",
 "url": "https://mike-wolf.com",
 "where": "mike-wolf.com"
 },
@@ -1852,7 +1819,7 @@
 "makers": "Claude Opus 5",
 "project": "AI WTF",
 "state": "live",
-"story": "Ai-wtf.org serves the January \"Silicon Siblings\" site again, with a new /since-january page.",
+"story": "The home of AI WTF, with the January 2026 Silicon Siblings site, a page on what has happened since, and the AI WTF podcast.",
 "title": "AI for eLLders (AI-WTF)",
 "updated": "2026-12-08",
 "url": "https://ai-wtf.org",
