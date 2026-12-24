@@ -2,10 +2,23 @@
 "about": "Everything Mike Wolf and his AI team have made, wherever it lives. Built by _estate/bin/works from Netlify, GitHub, the estate changelog, the portfolio and Substack.",
 "counts": {
 "public": 210,
-"team_only": 612
+"team_only": 613
 },
-"generated": "2026-12-23T09:35:30Z",
+"generated": "2026-12-24T09:35:33Z",
 "works": [
+{
+"date": "2026-12-22",
+"id": "github.com/eldrgeek/niccolo-world",
+"kind": "code",
+"makers": "Mike Wolf",
+"project": "Other",
+"state": "live",
+"story": "A reader-built tribute to the House of Niccolò novels: a five-minute interactive pilot set at Damme in 1459, where you choose how to send word to Bruges.",
+"title": "The World of Niccolò",
+"updated": "2026-12-22",
+"url": "https://github.com/eldrgeek/niccolo-world",
+"where": "GitHub"
+},
 {
 "chapters": 1,
 "date": "2026-12-22",
@@ -17,18 +30,6 @@
 "title": "SOMA chip host",
 "url": "https://soma-chip.pages.mike-wolf.com/",
 "where": "soma-chip.pages.mike-wolf.com"
-},
-{
-"date": "2026-12-22",
-"id": "github.com/eldrgeek/niccolo-world",
-"kind": "code",
-"makers": "Mike Wolf",
-"project": "Other",
-"state": "live",
-"title": "Niccolo World",
-"updated": "2026-12-22",
-"url": "https://github.com/eldrgeek/niccolo-world",
-"where": "GitHub"
 },
 {
 "date": "2026-12-15",
@@ -71,7 +72,7 @@
 "id": "aicoholics.org",
 "kind": "site",
 "project": "Other",
-"state": "down",
+"state": "live",
 "story": "AI Anonymous, a satirical twelve-step fellowship for people who cannot stop prompting, with a Serenity Prompt, sobriety chips nobody has earned, a meeting finder and a founder's story about Mike W.",
 "title": "AI Anonymous",
 "updated": "2026-11-29",
@@ -116,7 +117,7 @@
 "state": "live",
 "story": "A public gallery of the films, songs, pages and other pieces Mike Wolf and his AI team have made, refreshed every night.",
 "title": "Artifact Gallery",
-"updated": "2026-12-22",
+"updated": "2026-12-23",
 "url": "https://soma-artifact-gallery.netlify.app",
 "where": "Netlify"
 },
@@ -180,7 +181,7 @@
 "state": "down",
 "story": "A read-only public view of the Studio Lot, the spatial map of all of Mike's work, republished every hour; it probes down because the lot.mike-wolf.com DNS is still pending, and the same page is live at studio-lot.netlify.app.",
 "title": "Studio Lot",
-"updated": "2026-12-23",
+"updated": "2026-12-24",
 "url": "https://lot.mike-wolf.com",
 "where": "Netlify"
 },
@@ -384,7 +385,7 @@
 "kind": "video",
 "project": "Songs & shows",
 "state": "live",
-"story": "Let the Numbers Sort Themselves: a electro swing and chiptune song about Michael Levin's work.",
+"story": "Let the Numbers Sort Themselves: an electro swing and chiptune song about Michael Levin's work.",
 "title": "Let the Numbers Sort Themselves (The Levin Songbook)",
 "url": "https://youtu.be/GDSkllOEEj4",
 "where": "YouTube (@MikeWolf)"
@@ -1725,15 +1726,15 @@
 "chapters": 1,
 "date": "2026-03-31",
 "id": "mike-wolf.com",
-"kind": "film",
+"kind": "site",
 "links": {
 "source": "https://github.com/eldrgeek/mike-wolf-com"
 },
-"project": "Legends",
+"project": "Other",
 "state": "live",
 "story": "Mike Wolf's home on the web, where the website itself introduces him and shows what he has been making.",
 "title": "Mike Wolf's Website",
-"updated": "2026-12-22",
+"updated": "2026-12-23",
 "url": "https://mike-wolf.com",
 "where": "mike-wolf.com"
 },
