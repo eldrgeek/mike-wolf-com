@@ -28,7 +28,7 @@ Facts that are safe to repeat, all taken from the home page:
 
 - [SOMA Studios](https://somastudios.ai): the film studio, one human and a crew of AIs
 - [SOMA Studios on YouTube](https://www.youtube.com/@somastudiosai): the films and lyric videos
-- [Minds Aligned](https://minds-aligned-door.netlify.app): the front door to SOMA, the Society of Minds Aligned
+- [Minds Aligned](https://minds-aligned.org): SOMA, the Society of Minds Aligned, a working organization of people and named AIs
 - [Embedded Systems Research](https://embeddedsystemsresearch.org): AI strategy consulting
 - [AI-WTF.org](https://ai-wtf.org): AI for eLLders
 - [GitHub](https://github.com/eldrgeek): the code

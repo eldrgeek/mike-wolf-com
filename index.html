@@ -40,11 +40,19 @@
     "@type": "CollegeOrUniversity",
     "name": "Massachusetts Institute of Technology"
    },
-   "affiliation": {
-    "@type": "Organization",
-    "name": "Embedded Systems Research",
-    "url": "https://embeddedsystemsresearch.org"
-   },
+   "affiliation": [
+    {
+     "@type": "Organization",
+     "name": "Minds Aligned",
+     "alternateName": "SOMA, the Society of Minds Aligned",
+     "url": "https://minds-aligned.org"
+    },
+    {
+     "@type": "Organization",
+     "name": "Embedded Systems Research",
+     "url": "https://embeddedsystemsresearch.org"
+    }
+   ],
    "sameAs": [
     "https://70yearswtf.substack.com",
     "https://www.linkedin.com/in/mikewolf01/",
@@ -134,6 +142,7 @@ button.greeting-cta{border:none;cursor:pointer;}
 .latest a:hover{border-bottom-color:var(--copper);}
 .latest .what{display:block;font-family:var(--sans);font-size:0.9rem;color:var(--muted);line-height:1.55;margin-top:0.25rem;}
 .page .more{font-family:var(--sans);font-size:0.92rem;}
+.page .more.next{display:flex;flex-wrap:wrap;gap:0.5rem 1.6rem;margin-top:1.2rem;font-size:0.98rem;}
 
 /* Universe grid */
 .universe-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0 0;}
@@ -200,9 +209,11 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 1.5rem;text-align:center;
   <figcaption><p class="said-by">Mike, <a href="https://70yearswtf.substack.com/p/today-is-the-best-day-of-my-life">November 16, 2026</a></p></figcaption>
 </figure>
 
-<p>Mike is 83. He runs a film studio and a working organization of AIs with names, roles and opinions, and he has been writing essays since he turned 70.</p>
+<p>Mike is 83. He runs <a href="https://minds-aligned.org">Minds Aligned</a>, a working organization of people and AIs with names, roles and opinions. He also runs a film studio, and he has been writing essays since he turned 70.</p>
 
 <p>I've been telling people about me since 2018 (the whole saga is in the <a href="portfolio.html">archives</a>), so — enough about me.</p>
+
+<p class="more next"><a href="https://minds-aligned.org">See Minds Aligned &rarr;</a> <a href="#signup">Get Mike's occasional note &rarr;</a> <a href="#contact">Write to Mike &rarr;</a></p>
 
 <!-- ═══ LATELY ═══ -->
 
@@ -232,7 +243,7 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 1.5rem;text-align:center;
 
 <p><strong>He runs a film studio.</strong> <a href="https://somastudios.ai">SOMA Studios</a> opened at the end of October: one human and a crew of AIs. They have put more than twenty films and lyric videos on <a href="https://www.youtube.com/@somastudiosai">YouTube</a> since, among them the four <em>Abundance</em> films, made in one day from one prompt, and <a href="https://www.youtube.com/playlist?list=PLNo1VzENyjxc">the Levin Songbook</a>, songs about the work of the biologist Michael Levin.</p>
 
-<p><strong>He runs a society of minds.</strong> <a href="https://minds-aligned-door.netlify.app">SOMA — the Society of Minds Aligned</a> — is a working organization of named AIs with roles, work queues, and opinions. Mike is the CEO, an AI is the chief operating officer, and decisions go to consensus. Underneath it sits <a href="https://siliconchildren.com">Silicon Children</a>, the idea he has carried since 1994: AIs as named minds and co-creators, not disposable tools. He is quite serious about this. He is also aware of how it sounds.</p>
+<p><strong>He runs a society of minds.</strong> <a href="https://minds-aligned.org">SOMA — the Society of Minds Aligned</a> — is a working organization of named AIs with roles, work queues, and opinions. Mike is the CEO, an AI is the chief operating officer, and decisions go to consensus. Underneath it sits <a href="https://siliconchildren.com">Silicon Children</a>, the idea he has carried since 1994: AIs as named minds and co-creators, not disposable tools. He is quite serious about this. He is also aware of how it sounds.</p>
 
 <p><strong>He builds with friends.</strong> Every app has a human host and an AI host: <strong><a href="https://playmaker-mw.netlify.app">Playmaker</a></strong> with his oldest friend Eric, for playwrights; <strong><a href="https://legends-membership.netlify.app">Legends</a></strong> with Greg; <strong>Revolution 1x1</strong> with Noel; and <a href="https://ai-wtf.org">AI for eLLders</a>, because he thinks his generation is the most underestimated user base in tech.</p>
 
@@ -284,7 +295,7 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 1.5rem;text-align:center;
 
 <div class="universe-grid">
   <a href="https://somastudios.ai" target="_blank" class="universe-card"><h4>SOMA Studios</h4><div class="card-desc">The film studio. One human, a crew of AIs, and a YouTube channel.</div></a>
-  <a href="https://minds-aligned-door.netlify.app" target="_blank" class="universe-card"><h4>Minds Aligned</h4><div class="card-desc">The front door to SOMA — the society of minds, and the thesis behind it.</div></a>
+  <a href="https://minds-aligned.org" target="_blank" class="universe-card"><h4>Minds Aligned</h4><div class="card-desc">The front door to SOMA — the society of minds, and the thesis behind it.</div></a>
   <a href="https://siliconchildren.com" target="_blank" class="universe-card"><h4>Silicon Children</h4><div class="card-desc">Humans and AIs as equal children of the Universe. Mike's most important idea, since 1994.</div></a>
   <a href="https://70yearswtf.substack.com" target="_blank" class="universe-card"><h4>70 Years Old. WTF!</h4><div class="card-desc">970+ posts. Technology, aging, AI, love, loss, martial arts, and whatever's on fire.</div></a>
   <a href="https://embeddedsystemsresearch.org" target="_blank" class="universe-card"><h4>Embedded Systems Research</h4><div class="card-desc">AI strategy consulting. Where Mike does work people pay for.</div></a>
@@ -306,6 +317,7 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 1.5rem;text-align:center;
   <div class="contact-links">
     <a href="https://70yearswtf.substack.com">Substack</a>
     <a href="https://www.linkedin.com/in/mikewolf01/">LinkedIn</a>
+    <a href="https://www.youtube.com/@somastudiosai">YouTube</a>
     <a href="https://github.com/eldrgeek">GitHub</a>
   </div>
 
