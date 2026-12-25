@@ -7,6 +7,14 @@
 <meta name="description" content="One searchable list of everything Mike Wolf and his AI team have made — sites, apps, code, writing and films — wherever each one lives, in the order it was made.">
 <meta property="og:title" content="Mike Wolf — Works">
 <meta property="og:description" content="Everything we have made, wherever it lives, in the order we made it.">
+<link rel="canonical" href="https://mike-wolf.com/works.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mike-wolf.com/works.html">
+<meta property="og:image" content="https://mike-wolf.com/img/mike-wolf-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portrait of Mike Wolf beside his name.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,300;0,7..72,400;0,7..72,500;1,7..72,300;1,7..72,400&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
@@ -49,10 +57,10 @@
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
 :root{
   --bg:#faf8f4;--surface:#fff;--ink:#1a1a2e;--warm:#3d2c1e;
-  --copper:#b87333;--copper-light:rgba(184,115,51,0.07);--copper-border:rgba(184,115,51,0.22);
-  --teal:#2a9d8f;--teal-light:rgba(42,157,143,0.07);--teal-border:rgba(42,157,143,0.22);
+  --copper:#b87333;--copper-text:#a04e12;--copper-light:rgba(184,115,51,0.07);--copper-border:rgba(184,115,51,0.22);
+  --teal:#2a9d8f;--teal-text:#1b6e62;--teal-light:rgba(42,157,143,0.07);--teal-border:rgba(42,157,143,0.22);
   --plum:#7b4b94;--plum-light:rgba(123,75,148,0.08);
-  --muted:#6b6b7b;--light:#8b8b9b;--rule:rgba(26,26,46,0.09);
+  --muted:#6b6b7b;--light:#6b6b7b;--rule:rgba(26,26,46,0.09);
   --serif:'Literata',Georgia,serif;--sans:'Outfit',system-ui,sans-serif;--mono:'JetBrains Mono',monospace;
 }
 html{scroll-behavior:smooth;}
@@ -60,14 +68,14 @@ body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1
 a{color:inherit;}
 .nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(250,248,244,0.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--rule);height:56px;display:flex;align-items:center;justify-content:center;gap:2.2rem;padding:0 1rem;overflow-x:auto;}
 .nav a{font-size:0.8rem;font-weight:500;color:var(--muted);text-decoration:none;letter-spacing:0.03em;white-space:nowrap;}
-.nav a:hover{color:var(--ink);} .nav a.active{color:var(--copper);}
+.nav a:hover{color:var(--ink);} .nav a.active{color:var(--copper-text);}
 
 .page{max-width:860px;margin:0 auto;padding:6.5rem 1.25rem 4rem;}
 h1{font-family:var(--serif);font-size:clamp(2rem,5vw,2.9rem);font-weight:400;line-height:1.2;margin-bottom:0.8rem;}
 h1 em{font-style:italic;color:var(--copper);}
 .lede{font-family:var(--serif);font-size:1.05rem;color:var(--warm);line-height:1.8;max-width:62ch;margin-bottom:0.6rem;}
 .meta-line{font-family:var(--mono);font-size:0.68rem;letter-spacing:0.06em;color:var(--light);margin-bottom:1.8rem;}
-.meta-line button{font:inherit;color:var(--teal);background:none;border:none;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:0;}
+.meta-line button{font:inherit;color:var(--teal-text);background:none;border:none;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:0;}
 
 .controls{position:sticky;top:56px;z-index:50;background:rgba(250,248,244,0.96);backdrop-filter:blur(8px);padding:0.8rem 0 0.7rem;border-bottom:1px solid var(--rule);margin-bottom:1.5rem;}
 .search{width:100%;font:inherit;font-size:1rem;padding:0.65rem 0.9rem;border:1px solid var(--rule);background:var(--surface);border-radius:6px;color:var(--ink);}
@@ -80,7 +88,7 @@ select.chip{appearance:none;padding-right:1.6rem;background-image:linear-gradien
 label.toggle{font-size:0.76rem;color:var(--muted);display:inline-flex;gap:0.35rem;align-items:center;margin-left:auto;cursor:pointer;}
 .result-count{font-family:var(--mono);font-size:0.65rem;letter-spacing:0.08em;color:var(--light);margin-top:0.55rem;}
 
-.month{margin:2.2rem 0 0.6rem;font-family:var(--mono);font-size:0.66rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--copper);display:flex;align-items:center;gap:0.8rem;}
+.month{margin:2.2rem 0 0.6rem;font-family:var(--mono);font-size:0.66rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--copper-text);display:flex;align-items:center;gap:0.8rem;}
 .month::after{content:'';flex:1;border-top:1px solid var(--copper-border);}
 .item{display:grid;grid-template-columns:4.2rem 1fr;gap:0.9rem;padding:0.85rem 0;border-bottom:1px solid var(--rule);}
 .item .d{font-family:var(--mono);font-size:0.68rem;color:var(--light);padding-top:0.28rem;}
@@ -89,13 +97,13 @@ label.toggle{font-size:0.76rem;color:var(--muted);display:inline-flex;gap:0.35re
 .item h3 a:hover{border-bottom-color:var(--copper);}
 .item .story{font-family:var(--serif);font-size:0.9rem;color:var(--warm);line-height:1.6;margin-top:0.25rem;}
 .tags{display:flex;flex-wrap:wrap;gap:0.35rem 0.7rem;margin-top:0.4rem;font-size:0.72rem;color:var(--muted);}
-.tag{font-family:var(--mono);font-size:0.6rem;letter-spacing:0.12em;text-transform:uppercase;padding:0.08rem 0.45rem;border-radius:3px;background:var(--teal-light);color:var(--teal);}
+.tag{font-family:var(--mono);font-size:0.6rem;letter-spacing:0.12em;text-transform:uppercase;padding:0.08rem 0.45rem;border-radius:3px;background:var(--teal-light);color:var(--teal-text);}
 .tag.k-code{background:rgba(26,26,46,0.06);color:var(--muted);}
-.tag.k-writing{background:var(--copper-light);color:var(--copper);}
-.tag.k-film,.tag.k-artifact,.tag.k-accord{background:var(--plum-light);color:var(--plum);}
+.tag.k-writing{background:var(--copper-light);color:var(--copper-text);}
+.tag.k-film,.tag.k-video,.tag.k-artifact,.tag.k-accord{background:var(--plum-light);color:var(--plum);}
 .tag.off{background:rgba(160,60,60,0.08);color:#a03c3c;}
 .tag.team{background:var(--ink);color:var(--bg);}
-.tags a{color:var(--teal);}
+.tags a{color:var(--teal-text);}
 .why{font-size:0.72rem;color:var(--plum);font-style:italic;}
 .empty{font-family:var(--serif);color:var(--muted);padding:2rem 0;text-align:center;}
 
@@ -108,7 +116,7 @@ label.toggle{font-size:0.76rem;color:var(--muted);display:inline-flex;gap:0.35re
 .btn.ghost{background:transparent;color:var(--ink);}
 
 footer{border-top:1px solid var(--rule);padding:2.5rem 1.25rem;text-align:center;margin-top:3rem;}
-.footer-text{font-family:var(--serif);font-size:0.78rem;color:var(--light);line-height:1.8;max-width:58ch;margin:0 auto;font-style:italic;}
+.footer-text{font-family:var(--serif);font-size:0.85rem;color:var(--light);line-height:1.8;max-width:58ch;margin:0 auto;font-style:italic;}
 @media(max-width:600px){
   .nav{justify-content:flex-start;gap:1.3rem;}
   .item{grid-template-columns:1fr;gap:0.15rem;}
@@ -133,7 +141,7 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 1.25rem;text-align:center
 .launch .item h3 a::after{content:'';position:absolute;inset:0;}
 .launch .item:active{background:var(--copper-light);}
 .launch .item .story{font-size:0.82rem;margin-top:0.1rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-.launch .host{display:block;font-family:var(--mono);font-size:0.66rem;color:var(--teal);margin-top:0.1rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.launch .host{display:block;font-family:var(--mono);font-size:0.66rem;color:var(--teal-text);margin-top:0.1rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 .close-note.on{display:block;font-family:var(--serif);font-size:0.86rem;color:var(--muted);margin:1rem 0 0.2rem;font-style:italic;}
 </style>
 </head>
@@ -141,12 +149,11 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 1.25rem;text-align:center
 
 <nav class="nav">
   <a href="/">Home</a>
-  <a href="/#my-story">My Story</a>
-  <a href="songs.html">Songs</a>
-  <a href="portfolio.html">Portfolio</a>
-  <a href="works.html" class="active">Works</a>
+  <a href="/portfolio.html">Portfolio</a>
+  <a href="/works.html" class="active">Works</a>
+  <a href="/songs.html">Songs</a>
   <a href="https://library.mike-wolf.com">Library</a>
-  <a href="/#contact">Say Hello</a>
+  <a href="/#contact">Say hello</a>
 </nav>
 
 <div class="page">
@@ -211,7 +218,8 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 1.25rem;text-align:center
   // The private wiki page for a project, only once a signed-in team member has loaded the team-only map.
   function wikiFor(project) { var slug = S.wiki && S.wiki.projects && Object.prototype.hasOwnProperty.call(S.wiki.projects, project) && S.wiki.projects[project]; return slug ? S.wiki.base + encodeURIComponent(slug) : ''; }
   function offline(w) { return w.state === 'down' || w.state === 'gone'; }
-  function kindOk(w, kind) { return kind === 'all' || (kind === 'open' ? w.kind === 'site' || w.kind === 'app' : w.kind === kind); }
+  // The Films chip covers both tags the ledger uses for moving pictures: 'film' and 'video'.
+  function kindOk(w, kind) { return kind === 'all' || (kind === 'open' ? w.kind === 'site' || w.kind === 'app' : kind === 'film' ? w.kind === 'film' || w.kind === 'video' : w.kind === kind); }
   function hayOf(w) { return [w.title, w.story, w.project, w.where, w.url, w.makers, w.kind].join(' ').toLowerCase(); }
 
   // Typo tolerance, used only when no record contains every word exactly. The cost of one query
