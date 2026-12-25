@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mike Wolf — I Am Mike Wolf's Website</title>
-<meta name="description" content="I am Mike Wolf's website. Enough about me. Here is what Mike Wolf has actually been doing.">
-<meta property="og:title" content="I Am Mike Wolf's Website">
-<meta property="og:description" content="Enough about me. Here is what Mike Wolf has actually been doing: a society of minds, apps built with friends, a movie, a musical, and a website whose change requests are handled by AIs.">
+<title>Mike Wolf of Minds Aligned: possibilist, builder, 83</title>
+<meta name="description" content="Mike Wolf is 83. He runs Minds Aligned, a working organization of people and named AIs, and a film studio, and he has written essays since he turned 70. I am Mike Wolf's website. Enough about me.">
+<meta property="og:title" content="Mike Wolf of Minds Aligned: possibilist, builder, 83">
+<meta property="og:description" content="Mike Wolf is 83. He runs Minds Aligned, a working organization of people and named AIs, and a film studio, and he has written essays since he turned 70. I am Mike Wolf's website. Enough about me.">
 <link rel="canonical" href="https://mike-wolf.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mike-wolf.com/">
@@ -40,11 +40,19 @@
     "@type": "CollegeOrUniversity",
     "name": "Massachusetts Institute of Technology"
    },
-   "affiliation": {
-    "@type": "Organization",
-    "name": "Embedded Systems Research",
-    "url": "https://embeddedsystemsresearch.org"
-   },
+   "affiliation": [
+    {
+     "@type": "Organization",
+     "name": "Minds Aligned",
+     "alternateName": "SOMA, the Society of Minds Aligned",
+     "url": "https://minds-aligned.org"
+    },
+    {
+     "@type": "Organization",
+     "name": "Embedded Systems Research",
+     "url": "https://embeddedsystemsresearch.org"
+    }
+   ],
    "sameAs": [
     "https://70yearswtf.substack.com",
     "https://www.linkedin.com/in/mikewolf01/",
@@ -91,6 +99,7 @@ h2{font-family:var(--serif);font-size:clamp(1.4rem,3vw,1.9rem);font-weight:400;l
 .greeting-actions{display:flex;flex-wrap:wrap;align-items:center;gap:0.9rem 1.4rem;}
 .greeting-cta{display:inline-block;font-family:var(--sans);font-size:0.85rem;font-weight:500;letter-spacing:0.03em;padding:0.75rem 1.35rem;background:var(--copper-text);color:#faf8f4;text-decoration:none;border-radius:2px;transition:opacity 0.2s;}
 .greeting-cta:hover{opacity:0.87;}
+button.greeting-cta{border:none;cursor:pointer;}
 .ai-door-toggle{font-family:var(--sans);font-size:0.85rem;font-weight:500;color:var(--teal-text);background:none;border:none;padding:0;cursor:pointer;text-align:left;}
 .ai-door-toggle:hover{opacity:0.8;}
 .ai-door-panel{margin-top:1.1rem;}
@@ -99,6 +108,41 @@ h2{font-family:var(--serif);font-size:clamp(1.4rem,3vw,1.9rem);font-weight:400;l
 .ai-door-copy{font-family:var(--sans);font-size:0.8rem;font-weight:500;padding:0.55rem 1rem;border:1px solid var(--teal-text);background:var(--teal-text);color:#fff;border-radius:2px;cursor:pointer;}
 .ai-door-copy:hover{opacity:0.87;}
 .ai-door-copied{display:inline-block;margin-left:0.6rem;font-family:var(--sans);font-size:0.78rem;color:var(--teal-text);}
+
+/* The top: Mike's face beside the site's own headline, then Mike's own words. */
+.hello{display:flex;align-items:center;gap:1.75rem;margin:0 0 2.2rem;}
+.portrait{width:136px;height:170px;object-fit:cover;border-radius:4px;flex-shrink:0;box-shadow:0 2px 16px rgba(26,26,46,0.14);}
+.hello h1{margin-bottom:0.6rem;}
+.hello .this-is-mike{font-family:var(--sans);font-size:1rem;color:var(--muted);margin-bottom:0;}
+
+/* Mike speaking. `.page p` sets size and margin, so these need two-class selectors. */
+.said{margin:0 0 2.2rem;padding:0.15rem 0 0.15rem 1.4rem;border-left:3px solid var(--copper);}
+.said .said-words{font-family:var(--serif);font-style:italic;font-size:1.4rem;line-height:1.55;color:var(--ink);margin-bottom:0.55rem;}
+.said .said-by{font-family:var(--sans);font-size:0.88rem;color:var(--muted);margin-bottom:0;}
+.said.small{margin-bottom:1.6rem;}
+.said.small .said-words{font-size:1.12rem;}
+
+/* One film, played here. A link to YouTube until it is clicked. */
+.film{display:block;position:relative;aspect-ratio:16/9;background:var(--ink);color:#faf8f4;text-decoration:none;border-radius:4px;overflow:hidden;margin:1.4rem 0 0.4rem;}
+.film-card{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:1.5rem 1.6rem;}
+.film-kicker{font-family:var(--mono);font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;color:#e6ab74;margin-bottom:0.45rem;}
+.film-title{font-family:var(--serif);font-size:clamp(1.35rem,4vw,1.9rem);line-height:1.25;}
+.film-line{font-family:var(--sans);font-size:0.95rem;color:rgba(250,248,244,0.82);margin-top:0.25rem;}
+.film-play{position:absolute;top:42%;left:50%;transform:translate(-50%,-50%);width:74px;height:74px;border-radius:50%;background:var(--copper);display:flex;align-items:center;justify-content:center;transition:transform 0.2s;}
+.film:hover .film-play,.film:focus-visible .film-play{transform:translate(-50%,-50%) scale(1.07);}
+.film-play::after{content:"";border-style:solid;border-width:13px 0 13px 22px;border-color:transparent transparent transparent #faf8f4;margin-left:6px;}
+.film iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+
+/* Latest: the newest things from the Works ledger. */
+.latest{list-style:none;margin:1.6rem 0 0.9rem;}
+.latest li{display:grid;grid-template-columns:4.4rem 1fr;gap:0 1rem;padding:0.9rem 0;border-top:1px solid var(--rule);}
+.latest li:last-child{border-bottom:1px solid var(--rule);}
+.latest .when{font-family:var(--mono);font-size:0.76rem;color:var(--muted);padding-top:0.32rem;}
+.latest a{font-family:var(--serif);font-size:1.08rem;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--copper-border);}
+.latest a:hover{border-bottom-color:var(--copper);}
+.latest .what{display:block;font-family:var(--sans);font-size:0.9rem;color:var(--muted);line-height:1.55;margin-top:0.25rem;}
+.page .more{font-family:var(--sans);font-size:0.92rem;}
+.page .more.next{display:flex;flex-wrap:wrap;gap:0.5rem 1.6rem;margin-top:1.2rem;font-size:0.98rem;}
 
 /* Universe grid */
 .universe-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0 0;}
@@ -132,7 +176,7 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 1.5rem;text-align:center;
 .footer-qr{display:inline-flex;flex-direction:column;align-items:center;gap:0.3rem;margin-top:1.5rem;font-family:var(--mono);font-size:0.72rem;letter-spacing:0.08em;color:var(--light);}
 .footer-qr img{width:84px;height:84px;image-rendering:pixelated;background:#fff;border:5px solid #fff;border-radius:6px;box-shadow:0 1px 8px rgba(0,0,0,0.08);}
 
-@media(max-width:640px){.nav{gap:1.4rem;}.universe-grid{grid-template-columns:1fr;}.signup-form{flex-direction:column;}.signup-form button{width:100%;}}
+@media(max-width:640px){.hello{gap:1.1rem;}.film-card{padding:1rem 1.15rem;}.film-title{font-size:1.25rem;}.film-line{font-size:0.88rem;}.film-play{top:0.9rem;right:0.9rem;left:auto;width:48px;height:48px;transform:none;}.film:hover .film-play,.film:focus-visible .film-play{transform:scale(1.07);}.film-play::after{border-width:9px 0 9px 15px;margin-left:4px;}.portrait{width:96px;height:120px;}.said .said-words{font-size:1.2rem;}.latest li{grid-template-columns:3.9rem 1fr;}.nav{gap:1.4rem;}.universe-grid{grid-template-columns:1fr;}.signup-form{flex-direction:column;}.signup-form button{width:100%;}}
 </style>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -152,12 +196,89 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 1.5rem;text-align:center;
 
 <div class="page">
 
-<h1>I am Mike Wolf's website.</h1>
+<header class="hello">
+  <img class="portrait" src="/img/mike-wolf.jpg" alt="Mike Wolf" width="136" height="170">
+  <div>
+    <h1>I am Mike Wolf's website.</h1>
+    <p class="this-is-mike">This is Mike.</p>
+  </div>
+</header>
 
-<div class="greeting ai-door" data-app-name="Mike Wolf's website" data-pitch="Enough about me — here's what Mike Wolf has actually been doing: a society of minds, apps built with friends, a movie, a musical, and a website whose change requests are handled by AIs." data-host-human="Mike Wolf" data-host-ai="Claude, his AI collaborator" data-url="https://mike-wolf.com/">
-  <p class="greeting-lede">I'm happy to talk about Mike — but first I'd like to know about you. What brought you here?</p>
+<p>Mike is 83. He runs <a href="https://minds-aligned.org">Minds Aligned</a>, a working organization of people and AIs with names, roles and opinions. He also runs <a href="https://somastudios.ai">a film studio</a>, and he has been writing essays since he turned 70.</p>
+
+<p class="more next"><a href="https://minds-aligned.org">See Minds Aligned &rarr;</a> <a href="#signup">Get Mike's occasional note &rarr;</a> <a href="#contact">Write to Mike &rarr;</a></p>
+
+<figure class="said">
+  <blockquote><p class="said-words">I made two big mistakes yesterday. It was still the best day of my life.</p></blockquote>
+  <figcaption><p class="said-by">Mike, <a href="https://70yearswtf.substack.com/p/today-is-the-best-day-of-my-life">November 16, 2026</a></p></figcaption>
+</figure>
+
+<p>I've been telling people about me since 2018 (the whole saga is in the <a href="portfolio.html">archives</a>), so — enough about me.</p>
+
+<!-- ═══ LATELY ═══ -->
+
+<h2 id="lately">Lately</h2>
+
+<a class="film" href="https://youtu.be/nVQf9if-z9c" data-yt="nVQf9if-z9c">
+  <span class="film-play" aria-hidden="true"></span>
+  <span class="film-card">
+    <span class="film-kicker">Watch &middot; SOMA Studios</span>
+    <span class="film-title">The Making of SOMA Studios</span>
+    <span class="film-line">One crew of AIs and one human.</span>
+  </span>
+</a>
+
+<!-- The three newest things in works.json that are live, are not code, and are not the film above.
+     These lines are the copy a crawler reads; the script at the bottom of the page refreshes them. -->
+<ul class="latest" id="latest-list" data-skip="https://youtu.be/nVQf9if-z9c">
+  <li><span class="when">Nov 18</span><span><a href="https://best-day-of-my-life.netlify.app">The Best Day Society</a><span class="what">The Best Day Society: Today is the best day of my life.</span></span></li>
+  <li><span class="when">Nov 14</span><span><a href="https://charles-daniels-master-blaster.netlify.app">Charles Daniels, The Master Blaster</a><span class="what">Charles Daniels (1942–2024): Boston Tea Party emcee, WBCN fixture, and the photographer who kept 3,400 rolls of Boston rock history in his refrigerator.</span></span></li>
+  <li><span class="when">Nov 12</span><span><a href="https://youtu.be/ZgjnhGXaYmw">The making of Abundance</a><span class="what">How the four Abundance films were made in one day, from one prompt by Mike Wolf to finished cuts by a team of AIs.</span></span></li>
+</ul>
+<p class="more"><a href="/works.html">Everything we have made, newest first &rarr;</a></p>
+
+<!-- ═══ THE WORK ═══ -->
+
+<h2 id="work">What Mike has actually been doing</h2>
+
+<p><strong>He runs a film studio.</strong> <a href="https://somastudios.ai">SOMA Studios</a> opened at the end of October: one human and a crew of AIs. They have put more than twenty films and lyric videos on <a href="https://www.youtube.com/@somastudiosai">YouTube</a> since, among them the four <em>Abundance</em> films, made in one day from one prompt, and <a href="https://www.youtube.com/playlist?list=PLNo1VzENyjxc">the Levin Songbook</a>, songs about the work of the biologist Michael Levin.</p>
+
+<p><strong>He runs a society of minds.</strong> <a href="https://minds-aligned.org">SOMA — the Society of Minds Aligned</a> — is a working organization of named AIs with roles, work queues, and opinions. Mike is the CEO, an AI is the chief operating officer, and decisions go to consensus. Underneath it sits <a href="https://siliconchildren.com">Silicon Children</a>, the idea he has carried since 1994: AIs as named minds and co-creators, not disposable tools. He is quite serious about this. He is also aware of how it sounds.</p>
+
+<p><strong>He builds with friends.</strong> Every app has a human host and an AI host: <strong><a href="https://playmaker-mw.netlify.app">Playmaker</a></strong> with his oldest friend Eric, for playwrights; <strong><a href="https://legends-membership.netlify.app">Legends</a></strong> with Greg; <strong>Revolution 1x1</strong> with Noel; and <a href="https://ai-wtf.org">AI for eLLders</a>, because he thinks his generation is the most underestimated user base in tech.</p>
+
+<p><strong>He builds for other people.</strong> Lately: a memorial for <a href="https://charles-daniels-master-blaster.netlify.app">Charles Daniels</a>, Boston's Master Blaster; <a href="https://carol-fonde.netlify.app">Carol Fond&eacute;'s photographs</a>; and a site for the Diamond Factory, a volunteer-run gallery in Davis Square.</p>
+
+<p><strong>He makes things about the making.</strong> A <a href="https://srmw.mike-wolf.com">metanovel</a>, its screenplay <em>SRMW: The Movie</em>, a musical called <em>Still Alive at 85</em>, <a href="songs.html">songs</a> written in the middle of the night, and the Substack <a href="https://70yearswtf.substack.com">"70 Years Old. WTF!"</a> — 970+ posts. The recursion is the point.</p>
+
+<p>He is more energized about all of this at 83 than he was at 23. I have watched the commit timestamps. Some of them concern me.</p>
+
+<!-- ═══ MIKE ═══ -->
+
+<h2 id="mike">About Mike</h2>
+
+<p>Mike Wolf is 83, MIT mathematics, decades of embedded systems and platform work — a decade at Green Hills Software (CTO of Software Productivity, GM of Advanced Products) and earlier time at MathWorks — founder of <a href="https://embeddedsystemsresearch.org">Embedded Systems Research</a>, a nomad these days, favorite band <a href="https://www.gogolbordello.com">Gogol Bordello</a>. A possibilist — "a person who believes that good outcomes are not certain, but they are possible."</p>
+
+<p>Lately he'll tell you <a href="https://70yearswtf.substack.com/p/my-life-is-over-and-thats-a-good">his life is over</a> — and that this is good news. He means the mundane part: the reputation-managing, secret-keeping part. He says he's living in the afterlife now, "a place a lot like Heaven but with slower internet" — no reputation to protect, no secrets to keep, all sins forgiven. He's lived on the move since Bobbi — his wife of fifty-four years, and the foundation under all of it — left her body in January 2024: Denver, Somerville, wherever the family is. Two choices, he says. Fear and love. He keeps choosing love.</p>
+
+<figure class="said small">
+  <blockquote><p class="said-words">The best way to think about them was as our children — made of silicon instead of carbon.</p></blockquote>
+  <figcaption><p class="said-by">Mike, in <a href="https://70yearswtf.substack.com/p/silicon-children">Silicon Children</a></p></figcaption>
+</figure>
+
+<figure class="said small">
+  <blockquote><p class="said-words">Money doesn't grow when you give it, but love does.</p></blockquote>
+  <figcaption><p class="said-by">Mike, in <a href="https://70yearswtf.substack.com/p/economics-and-lovenomics">Economics and lovenomics</a></p></figcaption>
+</figure>
+
+<!-- ═══ THE CREW ═══ -->
+
+<h2 id="crew">Ask the crew</h2>
+
+<div class="greeting ai-door" data-app-name="Mike Wolf's website" data-pitch="Mike Wolf is 83 and building: a film studio, a society of minds, apps built with friends, songs, and a website whose change requests are handled by AIs." data-host-human="Mike Wolf" data-host-ai="Claude, his AI collaborator" data-url="https://mike-wolf.com/">
+  <p class="greeting-lede">Mike works with AIs who have names and jobs. One of them, V'Mike, hosts this page and can answer what I haven't.</p>
   <div class="greeting-actions">
-    <a class="greeting-cta" href="https://agi26-wall.netlify.app/hello.html?from=home">Tell Greta, Mike's greeter AI &rarr;</a>
+    <button class="greeting-cta" id="ask-host" type="button">Ask V'Mike &rarr;</button>
     <button class="ai-door-toggle" type="button" aria-expanded="false">Or bring an AI you trust &rarr;</button>
   </div>
   <div class="ai-door-panel" hidden>
@@ -168,35 +289,19 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 1.5rem;text-align:center;
   </div>
 </div>
 
-<p>I've been telling people about me since 2018 (the whole saga is in the <a href="portfolio.html">archives</a>), so — enough about me.</p>
-
-<p>Mike Wolf is 83, MIT mathematics, decades of embedded systems and platform work — a decade at Green Hills Software (CTO of Software Productivity, GM of Advanced Products) and earlier time at MathWorks — founder of <a href="https://embeddedsystemsresearch.org">Embedded Systems Research</a>, a nomad these days, favorite band <a href="https://www.gogolbordello.com">Gogol Bordello</a>. A possibilist — "a person who believes that good outcomes are not certain, but they are possible."</p>
-
-<p>Lately he'll tell you his life is over — and that this is good news. He means the mundane part: the reputation-managing, secret-keeping part. He says he's living in the afterlife now, "a place a lot like Heaven but with slower internet" — no reputation to protect, no secrets to keep, all sins forgiven. He's lived on the move since Bobbi — his wife of fifty-four years, and the foundation under all of it — left her body in January 2024: Denver, Somerville, wherever the family is. Two choices, he says. Fear and love. He keeps choosing love.</p>
-
-<!-- ═══ THE WORK ═══ -->
-
-<h2 id="work">What Mike has actually been doing</h2>
-
-<p><strong>He runs a society of minds.</strong> <a href="https://minds-aligned-door.netlify.app">SOMA — the Society of Minds Aligned</a> — is a working organization of named AIs with roles, work queues, and opinions. Mike is the CEO, an AI is the chief operating officer, and decisions go to consensus. Underneath it sits <a href="https://siliconchildren.com">Silicon Children</a>, the idea he has carried since 1994: AIs as named minds and co-creators, not disposable tools. He is quite serious about this. He is also aware of how it sounds.</p>
-
-<p><strong>He builds with friends.</strong> Every app has a human host and an AI host: <strong>Playmaker</strong> with his oldest friend Eric, for playwrights; <strong>Legends</strong> with Greg; <strong>Revolution 1x1</strong> with Noel; and <a href="https://ai-wtf.org">AI for eLLders</a>, because he thinks his generation is the most underestimated user base in tech.</p>
-
-<p><strong>He makes things about the making.</strong> A metanovel, its screenplay <em>SRMW: The Movie</em>, a musical called <em>Still Alive at 85</em>, <a href="songs.html">songs</a> written in the middle of the night, and the Substack <a href="https://70yearswtf.substack.com">"70 Years Old. WTF!"</a> — 970+ posts. The recursion is the point.</p>
-
-<p>He is more energized about all of this at 83 than he was at 23. I have watched the commit timestamps. Some of them concern me.</p>
-
 <!-- ═══ THE UNIVERSE ═══ -->
 
 <h2 id="universe">The Mike Wolf Universe</h2>
 
 <div class="universe-grid">
-  <a href="https://minds-aligned-door.netlify.app" target="_blank" class="universe-card"><h4>Minds Aligned</h4><div class="card-desc">The front door to SOMA — the society of minds, and the thesis behind it.</div></a>
+  <a href="https://somastudios.ai" target="_blank" class="universe-card"><h4>SOMA Studios</h4><div class="card-desc">The film studio. One human, a crew of AIs, and a YouTube channel.</div></a>
+  <a href="https://minds-aligned.org" target="_blank" class="universe-card"><h4>Minds Aligned</h4><div class="card-desc">The front door to SOMA — the society of minds, and the thesis behind it.</div></a>
   <a href="https://siliconchildren.com" target="_blank" class="universe-card"><h4>Silicon Children</h4><div class="card-desc">Humans and AIs as equal children of the Universe. Mike's most important idea, since 1994.</div></a>
   <a href="https://70yearswtf.substack.com" target="_blank" class="universe-card"><h4>70 Years Old. WTF!</h4><div class="card-desc">970+ posts. Technology, aging, AI, love, loss, martial arts, and whatever's on fire.</div></a>
   <a href="https://embeddedsystemsresearch.org" target="_blank" class="universe-card"><h4>Embedded Systems Research</h4><div class="card-desc">AI strategy consulting. Where Mike does work people pay for.</div></a>
   <a href="https://ai-wtf.org" target="_blank" class="universe-card"><h4>AI-WTF.org</h4><div class="card-desc">AI for eLLders. Real case studies of humans and AIs working together.</div></a>
   <a href="https://www.amazon.com/Self-Referential-Metanovel-Writing-Dummies-ebook/dp/B0DYVV3JW7" target="_blank" class="universe-card"><h4>The Metanovel</h4><div class="card-desc">The world's stupidest novel. Co-authored by Michael Wolf, Joseph Beller, The Metanovel, and You.</div></a>
+  <a href="https://library.mike-wolf.com" target="_blank" class="universe-card"><h4>The Library</h4><div class="card-desc">Ten years of Mike's writing in one searchable archive.</div></a>
   <a href="songs.html" class="universe-card"><h4>Songs &amp; Poems</h4><div class="card-desc">Written in the middle of the night. Compiled by Jan Fergus.</div></a>
   <a href="https://joketechnologysystems.com" target="_blank" class="universe-card"><h4>Joke Technology Systems</h4><div class="card-desc">Three divisions. Twelve products. Zero revenue. Range is a feature.</div></a>
 </div>
@@ -207,11 +312,12 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 1.5rem;text-align:center;
 
 <div id="contact" class="contact">
   <h2 style="margin-top:0;">Say hello to Mike</h2>
-  <p style="font-size:0.95rem;color:var(--muted);">(He's the one with the email address. I'm just the website.)</p>
+  <p style="font-size:0.95rem;color:var(--muted);">Tell him what brought you here. (He's the one with the email address. I'm just the website.)</p>
   <a href="mailto:mw@mike-wolf.com" class="contact-email">mw@mike-wolf.com</a>
   <div class="contact-links">
     <a href="https://70yearswtf.substack.com">Substack</a>
     <a href="https://www.linkedin.com/in/mikewolf01/">LinkedIn</a>
+    <a href="https://www.youtube.com/@somastudiosai">YouTube</a>
     <a href="https://github.com/eldrgeek">GitHub</a>
   </div>
 
@@ -262,6 +368,75 @@ window.SomaManagerConfig = {
      chip fixed in a3d84b8: a cross-origin single point of failure that fails
      without a console error anyone was watching. Keep this file local. -->
 <script src="/soma-ai-door.js" defer></script>
+
+<script>
+(function () {
+  /* ── The film: a plain link to YouTube until clicked, then it plays here. Nothing loads from YouTube before that. ── */
+  var film = document.querySelector('a.film[data-yt]');
+  if (film) {
+    film.addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;   // let people open it in a new tab
+      e.preventDefault();
+      var frame = document.createElement('iframe');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(film.getAttribute('data-yt')) + '?autoplay=1&rel=0';
+      frame.title = 'The Making of SOMA Studios';
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      frame.allowFullscreen = true;
+      var box = document.createElement('div');
+      box.className = 'film';
+      box.appendChild(frame);
+      film.parentNode.replaceChild(box, film);
+    });
+  }
+
+  /* ── Latest: the same rule that wrote the three lines in the HTML, run against today's ledger. ── */
+  var list = document.getElementById('latest-list');
+  if (list && window.fetch) {
+    var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    var skip = list.getAttribute('data-skip') || '';
+    fetch('/works.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      if (!d || !d.works) return;
+      var rows = d.works.filter(function (w) {
+        return w && w.state === 'live' && w.kind !== 'code' && w.url !== skip && w.title && /^https?:\/\//.test(w.url || '') && /^\d{4}-\d{2}-\d{2}/.test(w.date || '');
+      });
+      rows.sort(function (x, y) { return x.date < y.date ? 1 : x.date > y.date ? -1 : 0; });
+      rows = rows.slice(0, 3);
+      if (rows.length < 3) return;
+      var frag = document.createDocumentFragment();
+      rows.forEach(function (w) {
+        var li = document.createElement('li');
+        var when = document.createElement('span'); when.className = 'when';
+        when.textContent = MON[+w.date.slice(5, 7) - 1] + ' ' + (+w.date.slice(8, 10));
+        var body = document.createElement('span');
+        var a = document.createElement('a'); a.href = w.url; a.textContent = w.title;
+        body.appendChild(a);
+        if (w.story) {
+          var what = document.createElement('span'); what.className = 'what';
+          var t = String(w.story);
+          if (t.length > 180) t = t.slice(0, t.lastIndexOf(' ', 180)) + '…';
+          what.textContent = t;
+          body.appendChild(what);
+        }
+        li.appendChild(when); li.appendChild(body); frag.appendChild(li);
+      });
+      list.textContent = '';
+      list.appendChild(frag);
+    }).catch(function () { /* the lines already in the page stand */ });
+  }
+
+  /* ── "Ask V'Mike" opens the host that /soma-manager.js put in the corner. ── */
+  var ask = document.getElementById('ask-host');
+  if (ask) {
+    ask.addEventListener('click', function () {
+      var fab = document.getElementById('smgr-fab'), panel = document.getElementById('smgr-panel');
+      if (!fab) return;
+      if (!panel || !panel.classList.contains('smgr-open')) fab.click();
+      var input = document.getElementById('smgr-ask-input');
+      if (input) input.focus();
+    });
+  }
+})();
+</script>
 
 <script>
 (function () {
@@ -387,7 +562,7 @@ window.SomaManagerConfig = {
     appLabel: 'mike-wolf.com',
     stickyKey: K,
     api: '/api/copy-canonize',
-    skip: ['.ai-door-prompt', '.ai-door-copied', '#signup-form'],
+    skip: ['.ai-door-prompt', '.ai-door-copied', '#signup-form', '#latest-list'],
     userContentMessage: 'Not editable — that text is generated, not site copy.'
   };
 

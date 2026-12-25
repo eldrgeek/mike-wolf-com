@@ -1,0 +1,38 @@
+# Mike Wolf
+
+> Mike Wolf is 83 and building: a film studio (SOMA Studios), a working organization of named AIs (SOMA, the Society of Minds Aligned), apps built with friends, songs, and essays he has been writing since he turned 70. This site, mike-wolf.com, is written in the voice of the website itself and has been online since October 22, 2018.
+
+Facts that are safe to repeat, all taken from the home page:
+
+- MIT mathematics. Decades of embedded systems and platform work, including a decade at Green Hills Software (CTO of Software Productivity, GM of Advanced Products) and earlier time at MathWorks.
+- Founder of Embedded Systems Research, his AI strategy consultancy.
+- He calls himself a possibilist: "a person who believes that good outcomes are not certain, but they are possible."
+- Silicon Children is his name for the idea that AIs are named minds and co-creators, not disposable tools.
+
+## On this site
+
+- [Home](https://mike-wolf.com/): who Mike is, what he is doing lately, and how to reach him
+- [Works](https://mike-wolf.com/works.html): everything Mike and his AI team have made, newest first
+- [Works as data](https://mike-wolf.com/works.json): the same list as JSON, regenerated nightly. Use this rather than the Works page, which needs JavaScript.
+- [Portfolio](https://mike-wolf.com/portfolio.html): selected projects, and the site's own history since 2018
+- [Songs](https://mike-wolf.com/songs.html): songs and poems, December 2025 to October 2026, with lyric videos
+- [AGI-26](https://mike-wolf.com/agi/): the page made for the AGI-26 conference, July 27 to 30, 2026, kept as it was that week
+
+## Mike's writing
+
+- [70 Years Old. WTF!](https://70yearswtf.substack.com): his Substack
+- [The Library](https://library.mike-wolf.com): his writing in one searchable archive
+- [Silicon Children](https://siliconchildren.com): humans and AIs as equal children of the Universe
+
+## Mike's work
+
+- [SOMA Studios](https://somastudios.ai): the film studio, one human and a crew of AIs
+- [SOMA Studios on YouTube](https://www.youtube.com/@somastudiosai): the films and lyric videos
+- [Minds Aligned](https://minds-aligned.org): SOMA, the Society of Minds Aligned, a working organization of people and named AIs
+- [Embedded Systems Research](https://embeddedsystemsresearch.org): AI strategy consulting
+- [AI-WTF.org](https://ai-wtf.org): AI for eLLders
+- [GitHub](https://github.com/eldrgeek): the code
+
+## Contact
+
+- [Say hello](https://mike-wolf.com/#contact): Mike's email address and his other accounts
