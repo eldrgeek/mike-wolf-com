@@ -2,9 +2,9 @@
 "about": "Everything Mike Wolf and his AI team have made, wherever it lives. Built by _estate/bin/works from Netlify, GitHub, the estate changelog, the portfolio and Substack.",
 "counts": {
 "public": 210,
-"team_only": 613
+"team_only": 614
 },
-"generated": "2026-12-24T09:35:33Z",
+"generated": "2026-12-25T09:35:34Z",
 "works": [
 {
 "date": "2026-12-22",
@@ -117,7 +117,7 @@
 "state": "live",
 "story": "A public gallery of the films, songs, pages and other pieces Mike Wolf and his AI team have made, refreshed every night.",
 "title": "Artifact Gallery",
-"updated": "2026-12-23",
+"updated": "2026-12-24",
 "url": "https://soma-artifact-gallery.netlify.app",
 "where": "Netlify"
 },
@@ -181,7 +181,7 @@
 "state": "down",
 "story": "A read-only public view of the Studio Lot, the spatial map of all of Mike's work, republished every hour; it probes down because the lot.mike-wolf.com DNS is still pending, and the same page is live at studio-lot.netlify.app.",
 "title": "Studio Lot",
-"updated": "2026-12-24",
+"updated": "2026-12-25",
 "url": "https://lot.mike-wolf.com",
 "where": "Netlify"
 },
@@ -859,7 +859,7 @@
 },
 "project": "SOMA",
 "state": "live",
-"story": "Six of the team's working standards, distilled on 2026-07-30 into prompt blocks anyone can hand to their own AI, starting with \"dispatch and Ralph-loop to completion\"; the Netlify site is offline now.",
+"story": "Six of the team's working standards, distilled on 2026-07-30 into prompt blocks anyone can hand to their own AI, starting with \"dispatch and Ralph-loop to completion\".",
 "title": "Portable Canon — SOMA",
 "updated": "2026-12-04",
 "url": "https://portable-canon.netlify.app",
@@ -1019,7 +1019,7 @@
 "state": "live",
 "story": "A free folder of knowledge for growing your own working community of people and AIs from the AI subscription you already have, starting with a card you hand to your chat.",
 "title": "Community Seed",
-"updated": "2026-12-04",
+"updated": "2026-12-24",
 "url": "https://community-seed.netlify.app",
 "where": "Netlify"
 },
@@ -1734,7 +1734,7 @@
 "state": "live",
 "story": "Mike Wolf's home on the web, where the website itself introduces him and shows what he has been making.",
 "title": "Mike Wolf's Website",
-"updated": "2026-12-23",
+"updated": "2026-12-24",
 "url": "https://mike-wolf.com",
 "where": "mike-wolf.com"
 },
