@@ -142,7 +142,6 @@ button.greeting-cta{border:none;cursor:pointer;}
 .latest a:hover{border-bottom-color:var(--copper);}
 .latest .what{display:block;font-family:var(--sans);font-size:0.9rem;color:var(--muted);line-height:1.55;margin-top:0.25rem;}
 .page .more{font-family:var(--sans);font-size:0.92rem;}
-.page .more.next{display:flex;flex-wrap:wrap;gap:0.5rem 1.6rem;margin-top:1.2rem;font-size:0.98rem;}
 
 /* Universe grid */
 .universe-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0 0;}
@@ -171,6 +170,7 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 1.5rem;text-align:center;
 
 @media(max-width:640px){.hello{gap:1.1rem;}.film-card{padding:1rem 1.15rem;}.film-title{font-size:1.25rem;}.film-line{font-size:0.88rem;}.film-play{top:0.9rem;right:0.9rem;left:auto;width:48px;height:48px;transform:none;}.film:hover .film-play,.film:focus-visible .film-play{transform:scale(1.07);}.film-play::after{border-width:9px 0 9px 15px;margin-left:4px;}.portrait{width:96px;height:120px;}.said .said-words{font-size:1.2rem;}.latest li{grid-template-columns:3.9rem 1fr;}.nav{gap:1.4rem;}.universe-grid{grid-template-columns:1fr;}.signup-form{flex-direction:column;}.signup-form button{width:100%;}}
 </style>
+<link rel="stylesheet" href="/css/brand.css">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
@@ -180,6 +180,7 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 1.5rem;text-align:center;
 <body>
 
 <nav class="nav">
+  <a class="brand" href="/" aria-label="Mike Wolf, home"><span class="word">Mike Wolf</span><span class="star" aria-hidden="true">&#10022;</span></a>
   <a href="/portfolio.html">Portfolio</a>
   <a href="/works.html">Works</a>
   <a href="/songs.html">Songs</a>
@@ -189,17 +190,22 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 1.5rem;text-align:center;
 
 <div class="page">
 
-<header class="hello">
-  <img class="portrait" src="/img/mike-wolf.jpg" alt="Mike Wolf" width="136" height="170">
+<header class="hello wide">
+  <div class="portrait-wrap"><img class="portrait" src="/img/mike-wolf.jpg" alt="Mike Wolf" width="206" height="258"></div>
   <div>
+    <p class="eyebrow"><span class="long">mike-wolf.com &middot; </span>version 6 &middot; born <span class="long">October 22, </span>2018</p>
     <h1>I am Mike Wolf's website.</h1>
     <p class="this-is-mike">This is Mike.</p>
   </div>
 </header>
 
-<p>Mike is 83. He runs <a href="https://minds-aligned.org">Minds Aligned</a>, a working organization of people and AIs with names, roles and opinions. He also runs <a href="https://somastudios.ai">a film studio</a>, and he has been writing essays since he turned 70.</p>
+<p class="lede">Mike is 83. He runs <a href="https://minds-aligned.org">Minds Aligned</a>, a working organization of people and AIs with names, roles and opinions. He also runs <a href="https://somastudios.ai">a film studio</a>, and he has been writing essays since he turned 70.</p>
 
-<p class="more next"><a href="https://minds-aligned.org">See Minds Aligned &rarr;</a> <a href="https://70yearswtf.substack.com/subscribe">Subscribe to his Substack &rarr;</a> <a href="#contact">Write to Mike &rarr;</a></p>
+<div class="btn-row">
+  <a class="btn" href="https://minds-aligned.org">See Minds Aligned &rarr;</a>
+  <a class="btn quiet" href="https://70yearswtf.substack.com/subscribe">Subscribe to his Substack &rarr;</a>
+  <a class="btn quiet" href="#contact">Write to Mike &rarr;</a>
+</div>
 
 <figure class="said">
   <blockquote><p class="said-words">I made two big mistakes yesterday. It was still the best day of my life.</p></blockquote>
@@ -208,11 +214,43 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 1.5rem;text-align:center;
 
 <p>I've been telling people about me since 2018 (the whole saga is in the <a href="portfolio.html">archives</a>), so — enough about me.</p>
 
+<!-- ═══ START HERE ═══ -->
+<!-- Three things a stranger can check in five minutes. Each figure comes from the page it links to. -->
+
+<h2 id="start">Start here</h2>
+
+<div class="proofs wide">
+  <a class="proof" href="/portfolio.html">
+    <span class="proof-art" aria-hidden="true"><span class="proof-num">1:45</span><span class="proof-unit">of video</span></span>
+    <span class="proof-body">
+      <span class="proof-title">Spec Explorer</span>
+      <span class="proof-line">Two dense reference documents, turned into something you can question in plain English.</span>
+      <span class="proof-go">Watch the walkthrough</span>
+    </span>
+  </a>
+  <a class="proof" href="/agi/#speakers">
+    <span class="proof-art" aria-hidden="true"><span class="proof-num">AGI-26</span><span class="proof-unit">San Francisco &middot; July 2026</span></span>
+    <span class="proof-body">
+      <span class="proof-title">Rooms for the AGI-26 speakers</span>
+      <span class="proof-line">Each one is built from that thinker's own published work. You can walk in and ask it questions.</span>
+      <span class="proof-go">Walk in</span>
+    </span>
+  </a>
+  <a class="proof" href="https://www.youtube.com/playlist?list=PLNo1VzENyjxc">
+    <span class="proof-art" aria-hidden="true"><span class="proof-num">12</span><span class="proof-unit">songs</span></span>
+    <span class="proof-body">
+      <span class="proof-title">The Levin Songbook</span>
+      <span class="proof-line">Songs about the work of the biologist Michael Levin, each one a lyric video from SOMA Studios.</span>
+      <span class="proof-go">Listen</span>
+    </span>
+  </a>
+</div>
+
 <!-- ═══ LATELY ═══ -->
 
 <h2 id="lately">Lately</h2>
 
-<a class="film" href="https://youtu.be/nVQf9if-z9c" data-yt="nVQf9if-z9c">
+<a class="film" href="https://youtu.be/nVQf9if-z9c" data-yt="nVQf9if-z9c" style="--poster:url('https://i.ytimg.com/vi/nVQf9if-z9c/hqdefault.jpg')">
   <span class="film-play" aria-hidden="true"></span>
   <span class="film-card">
     <span class="film-kicker">Watch &middot; SOMA Studios</span>
@@ -518,5 +556,6 @@ window.SomaManagerConfig = {
   });
 })();
 </script>
+<script src="/js/brand.js" defer></script>
 </body>
 </html>
