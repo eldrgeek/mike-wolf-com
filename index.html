@@ -161,15 +161,8 @@ hr.rule{border:none;border-top:1px solid var(--rule);margin:3.5rem 0;}
 .contact-links a{font-size:0.8rem;color:var(--muted);text-decoration:none;}
 .contact-links a:hover{color:var(--ink);}
 .contact .signup-lead{font-family:var(--sans);font-size:0.85rem;color:var(--muted);line-height:1.6;margin:2.5rem 0 0.9rem;}
-.signup-form{display:flex;flex-wrap:wrap;gap:0.6rem;justify-content:center;align-items:stretch;max-width:420px;margin:0 auto;}
-.signup-form input[type="email"]{flex:1 1 200px;min-width:0;font-family:var(--sans);font-size:0.9rem;padding:0.7rem 0.9rem;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:2px;outline:none;transition:border-color 0.2s;}
-.signup-form input[type="email"]:focus{border-color:var(--copper);}
-.signup-form button{font-family:var(--sans);font-size:0.8rem;font-weight:500;letter-spacing:0.04em;padding:0.7rem 1.2rem;border:1px solid var(--copper-text);background:var(--copper-text);color:#faf8f4;cursor:pointer;border-radius:2px;transition:opacity 0.2s;}
-.signup-form button:hover{opacity:0.92;}
-.signup-form button:disabled{opacity:0.55;cursor:not-allowed;}
-.signup-msg{font-family:var(--sans);font-size:0.8rem;margin-top:0.85rem;min-height:1.2em;color:var(--muted);}
-.signup-msg.ok{color:var(--teal-text);}
-.signup-msg.err{color:#a33;}
+.signup-button{display:inline-block;font-family:var(--sans);font-size:0.85rem;font-weight:500;letter-spacing:0.03em;padding:0.75rem 1.35rem;background:var(--copper-text);color:#faf8f4;text-decoration:none;border-radius:2px;transition:opacity 0.2s;}
+.signup-button:hover{opacity:0.87;}
 
 footer{border-top:1px solid var(--rule);padding:2.5rem 1.5rem;text-align:center;margin-top:3rem;}
 .footer-text{font-family:var(--serif);font-size:0.85rem;color:var(--light);line-height:1.8;max-width:50ch;margin:0 auto;font-style:italic;}
@@ -206,7 +199,7 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 1.5rem;text-align:center;
 
 <p>Mike is 83. He runs <a href="https://minds-aligned.org">Minds Aligned</a>, a working organization of people and AIs with names, roles and opinions. He also runs <a href="https://somastudios.ai">a film studio</a>, and he has been writing essays since he turned 70.</p>
 
-<p class="more next"><a href="https://minds-aligned.org">See Minds Aligned &rarr;</a> <a href="#signup">Get Mike's occasional note &rarr;</a> <a href="#contact">Write to Mike &rarr;</a></p>
+<p class="more next"><a href="https://minds-aligned.org">See Minds Aligned &rarr;</a> <a href="https://70yearswtf.substack.com/subscribe">Subscribe to his Substack &rarr;</a> <a href="#contact">Write to Mike &rarr;</a></p>
 
 <figure class="said">
   <blockquote><p class="said-words">I made two big mistakes yesterday. It was still the best day of my life.</p></blockquote>
@@ -321,12 +314,8 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 1.5rem;text-align:center;
     <a href="https://github.com/eldrgeek">GitHub</a>
   </div>
 
-  <p class="signup-lead" id="signup">Want the occasional note — new films, songs, SOMA milestones? No spam.</p>
-  <form class="signup-form" id="signup-form" novalidate>
-    <input type="email" id="signup-email" name="email" placeholder="you@example.com" autocomplete="email" required aria-label="Email address">
-    <button type="submit" id="signup-submit">Sign up</button>
-  </form>
-  <div class="signup-msg" id="signup-msg" role="status" aria-live="polite"></div>
+  <p class="signup-lead" id="signup">Want to hear when Mike writes something new? It goes out on his Substack.</p>
+  <a class="signup-button" href="https://70yearswtf.substack.com/subscribe">Subscribe on Substack &rarr;</a>
 </div>
 
 </div><!-- .page -->
@@ -438,61 +427,6 @@ window.SomaManagerConfig = {
 })();
 </script>
 
-<script>
-(function () {
-  /* ── Signup → /.netlify/functions/subscribe ── */
-  var form = document.getElementById('signup-form');
-  var emailEl = document.getElementById('signup-email');
-  var submitBtn = document.getElementById('signup-submit');
-  var msgEl = document.getElementById('signup-msg');
-  var emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-  if (form) {
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var email = (emailEl.value || '').trim();
-      msgEl.className = 'signup-msg';
-      if (!email || !emailRe.test(email)) {
-        msgEl.textContent = 'Please enter a valid email address.';
-        msgEl.classList.add('err');
-        emailEl.focus();
-        return;
-      }
-      submitBtn.disabled = true;
-      msgEl.textContent = 'Signing you up…';
-      fetch('/.netlify/functions/subscribe', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: email }),
-      })
-        .then(function (res) {
-          return res.json().then(function (data) {
-            return { ok: res.ok, status: res.status, data: data };
-          });
-        })
-        .then(function (r) {
-          if (r.ok && r.data && r.data.ok) {
-            msgEl.textContent = r.data.already
-              ? "You're already on the list — thank you."
-              : "You're in. We'll be in touch when there's something worth sharing.";
-            msgEl.classList.add('ok');
-            form.reset();
-          } else {
-            msgEl.textContent = (r.data && r.data.error) || 'Something went wrong. Try again in a moment.';
-            msgEl.classList.add('err');
-          }
-        })
-        .catch(function () {
-          msgEl.textContent = 'Network error — please try again.';
-          msgEl.classList.add('err');
-        })
-        .finally(function () {
-          submitBtn.disabled = false;
-        });
-    });
-  }
-})();
-</script>
 
 <!-- SOMA App Standard §8 — feedback chip. This is the page's ONE feedback
      control. Until 2026-10-09 the page also carried its own edge "Feedback"
@@ -562,7 +496,7 @@ window.SomaManagerConfig = {
     appLabel: 'mike-wolf.com',
     stickyKey: K,
     api: '/api/copy-canonize',
-    skip: ['.ai-door-prompt', '.ai-door-copied', '#signup-form', '#latest-list'],
+    skip: ['.ai-door-prompt', '.ai-door-copied', '#latest-list'],
     userContentMessage: 'Not editable — that text is generated, not site copy.'
   };
 
