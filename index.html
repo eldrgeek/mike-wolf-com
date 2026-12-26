@@ -7,6 +7,54 @@
 <meta name="description" content="I am Mike Wolf's website. Enough about me. Here is what Mike Wolf has actually been doing.">
 <meta property="og:title" content="I Am Mike Wolf's Website">
 <meta property="og:description" content="Enough about me. Here is what Mike Wolf has actually been doing: a society of minds, apps built with friends, a movie, a musical, and a website whose change requests are handled by AIs.">
+<link rel="canonical" href="https://mike-wolf.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mike-wolf.com/">
+<meta property="og:image" content="https://mike-wolf.com/img/mike-wolf-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portrait of Mike Wolf beside his name.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://mike-wolf.com/#website",
+   "url": "https://mike-wolf.com/",
+   "name": "Mike Wolf's website",
+   "about": {
+    "@id": "https://mike-wolf.com/#mike"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://mike-wolf.com/#mike",
+   "name": "Mike Wolf",
+   "alternateName": "Michael Wolf",
+   "url": "https://mike-wolf.com/",
+   "image": "https://mike-wolf.com/img/mike-wolf-card.jpg",
+   "description": "Mike Wolf is 83: MIT mathematics, decades of embedded systems and platform work at Green Hills Software and MathWorks, founder of Embedded Systems Research. He runs SOMA, the Society of Minds Aligned, a working organization of named AIs, and writes the Substack 70 Years Old. WTF!",
+   "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Massachusetts Institute of Technology"
+   },
+   "affiliation": {
+    "@type": "Organization",
+    "name": "Embedded Systems Research",
+    "url": "https://embeddedsystemsresearch.org"
+   },
+   "sameAs": [
+    "https://70yearswtf.substack.com",
+    "https://www.linkedin.com/in/mikewolf01/",
+    "https://github.com/eldrgeek",
+    "https://library.mike-wolf.com"
+   ]
+  }
+ ]
+}
+</script>
 <!-- Hello. I am the source code. Version 6. I say less now. It was time. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,9 +63,9 @@
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
 :root{
   --bg:#faf8f4;--surface:#fff;--ink:#1a1a2e;--warm:#3d2c1e;
-  --copper:#b87333;--copper-light:rgba(184,115,51,0.06);--copper-border:rgba(184,115,51,0.15);
-  --teal:#2a9d8f;
-  --muted:#6b6b7b;--light:#9b9bab;--rule:rgba(26,26,46,0.08);
+  --copper:#b87333;--copper-text:#a04e12;--copper-light:rgba(184,115,51,0.06);--copper-border:rgba(184,115,51,0.15);
+  --teal:#2a9d8f;--teal-text:#1b6e62;
+  --muted:#6b6b7b;--light:#6b6b7b;--rule:rgba(26,26,46,0.08);
   --serif:'Literata',Georgia,serif;--sans:'Outfit',system-ui,sans-serif;--mono:'JetBrains Mono',monospace;
 }
 html{scroll-behavior:smooth;}
@@ -29,7 +77,7 @@ body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1
 
 .page{max-width:640px;margin:0 auto;padding:7rem 1.5rem 3rem;}
 .page p{font-family:var(--serif);font-size:1.05rem;color:var(--warm);line-height:1.9;margin-bottom:1.5rem;}
-.page p a{color:var(--teal);text-decoration:underline;text-decoration-color:rgba(42,157,143,0.3);text-underline-offset:3px;}
+.page p a{color:var(--teal-text);text-decoration:underline;text-decoration-color:rgba(42,157,143,0.3);text-underline-offset:3px;}
 .page p a:hover{text-decoration-color:var(--teal);}
 
 h1{font-family:var(--serif);font-size:clamp(2rem,5vw,3rem);font-weight:400;line-height:1.2;margin-bottom:2rem;}
@@ -41,29 +89,29 @@ h2{font-family:var(--serif);font-size:clamp(1.4rem,3vw,1.9rem);font-weight:400;l
 /* `.page p` already sets size and margin, so these need two-class selectors. */
 .greeting .greeting-lede{font-family:var(--serif);font-size:1.2rem;line-height:1.65;color:var(--ink);margin-bottom:1.2rem;}
 .greeting-actions{display:flex;flex-wrap:wrap;align-items:center;gap:0.9rem 1.4rem;}
-.greeting-cta{display:inline-block;font-family:var(--sans);font-size:0.85rem;font-weight:500;letter-spacing:0.03em;padding:0.75rem 1.35rem;background:var(--copper);color:#faf8f4;text-decoration:none;border-radius:2px;transition:opacity 0.2s;}
+.greeting-cta{display:inline-block;font-family:var(--sans);font-size:0.85rem;font-weight:500;letter-spacing:0.03em;padding:0.75rem 1.35rem;background:var(--copper-text);color:#faf8f4;text-decoration:none;border-radius:2px;transition:opacity 0.2s;}
 .greeting-cta:hover{opacity:0.87;}
-.ai-door-toggle{font-family:var(--sans);font-size:0.85rem;font-weight:500;color:var(--teal);background:none;border:none;padding:0;cursor:pointer;text-align:left;}
+.ai-door-toggle{font-family:var(--sans);font-size:0.85rem;font-weight:500;color:var(--teal-text);background:none;border:none;padding:0;cursor:pointer;text-align:left;}
 .ai-door-toggle:hover{opacity:0.8;}
 .ai-door-panel{margin-top:1.1rem;}
 .ai-door-sub{font-family:var(--sans);font-size:0.8rem;color:var(--muted);line-height:1.55;margin-bottom:0.75rem;}
 .ai-door-prompt{white-space:pre-wrap;font-family:var(--mono);font-size:0.72rem;line-height:1.65;color:var(--warm);background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:1rem;margin:0 0 0.75rem;}
-.ai-door-copy{font-family:var(--sans);font-size:0.8rem;font-weight:500;padding:0.55rem 1rem;border:1px solid var(--teal);background:var(--teal);color:#fff;border-radius:2px;cursor:pointer;}
+.ai-door-copy{font-family:var(--sans);font-size:0.8rem;font-weight:500;padding:0.55rem 1rem;border:1px solid var(--teal-text);background:var(--teal-text);color:#fff;border-radius:2px;cursor:pointer;}
 .ai-door-copy:hover{opacity:0.87;}
-.ai-door-copied{display:inline-block;margin-left:0.6rem;font-family:var(--sans);font-size:0.78rem;color:var(--teal);}
+.ai-door-copied{display:inline-block;margin-left:0.6rem;font-family:var(--sans);font-size:0.78rem;color:var(--teal-text);}
 
 /* Universe grid */
 .universe-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0 0;}
 .universe-card{border:1px solid var(--rule);padding:1.25rem 1.4rem;background:var(--surface);transition:all 0.3s;text-decoration:none;color:inherit;display:block;}
 .universe-card:hover{border-color:var(--copper);transform:translateY(-2px);box-shadow:0 4px 16px rgba(0,0,0,0.04);}
 .universe-card h4{font-family:var(--serif);font-size:1.05rem;font-weight:400;margin-bottom:0.3rem;}
-.universe-card .card-desc{font-family:var(--sans);font-size:0.78rem;color:var(--muted);line-height:1.5;}
+.universe-card .card-desc{font-family:var(--sans);font-size:0.85rem;color:var(--muted);line-height:1.5;}
 
 hr.rule{border:none;border-top:1px solid var(--rule);margin:3.5rem 0;}
 
 /* Say hello: contact + signup in one closing block */
 .contact{text-align:center;}
-.contact-email{font-family:var(--serif);font-size:1.3rem;color:var(--copper);text-decoration:none;border-bottom:2px solid var(--copper-border);padding-bottom:3px;transition:border-color 0.2s;}
+.contact-email{font-family:var(--serif);font-size:1.3rem;color:var(--copper-text);text-decoration:none;border-bottom:2px solid var(--copper-border);padding-bottom:3px;transition:border-color 0.2s;}
 .contact-email:hover{border-color:var(--copper);}
 .contact-links{display:flex;justify-content:center;gap:1.8rem;margin-top:1.4rem;flex-wrap:wrap;}
 .contact-links a{font-size:0.8rem;color:var(--muted);text-decoration:none;}
@@ -72,16 +120,16 @@ hr.rule{border:none;border-top:1px solid var(--rule);margin:3.5rem 0;}
 .signup-form{display:flex;flex-wrap:wrap;gap:0.6rem;justify-content:center;align-items:stretch;max-width:420px;margin:0 auto;}
 .signup-form input[type="email"]{flex:1 1 200px;min-width:0;font-family:var(--sans);font-size:0.9rem;padding:0.7rem 0.9rem;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:2px;outline:none;transition:border-color 0.2s;}
 .signup-form input[type="email"]:focus{border-color:var(--copper);}
-.signup-form button{font-family:var(--sans);font-size:0.8rem;font-weight:500;letter-spacing:0.04em;padding:0.7rem 1.2rem;border:1px solid var(--copper);background:var(--copper);color:#faf8f4;cursor:pointer;border-radius:2px;transition:opacity 0.2s;}
+.signup-form button{font-family:var(--sans);font-size:0.8rem;font-weight:500;letter-spacing:0.04em;padding:0.7rem 1.2rem;border:1px solid var(--copper-text);background:var(--copper-text);color:#faf8f4;cursor:pointer;border-radius:2px;transition:opacity 0.2s;}
 .signup-form button:hover{opacity:0.92;}
 .signup-form button:disabled{opacity:0.55;cursor:not-allowed;}
 .signup-msg{font-family:var(--sans);font-size:0.8rem;margin-top:0.85rem;min-height:1.2em;color:var(--muted);}
-.signup-msg.ok{color:var(--teal);}
+.signup-msg.ok{color:var(--teal-text);}
 .signup-msg.err{color:#a33;}
 
 footer{border-top:1px solid var(--rule);padding:2.5rem 1.5rem;text-align:center;margin-top:3rem;}
-.footer-text{font-family:var(--serif);font-size:0.75rem;color:var(--light);line-height:1.8;max-width:50ch;margin:0 auto;font-style:italic;}
-.footer-qr{display:inline-flex;flex-direction:column;align-items:center;gap:0.3rem;margin-top:1.5rem;font-family:var(--mono);font-size:0.58rem;letter-spacing:0.08em;color:var(--light);}
+.footer-text{font-family:var(--serif);font-size:0.85rem;color:var(--light);line-height:1.8;max-width:50ch;margin:0 auto;font-style:italic;}
+.footer-qr{display:inline-flex;flex-direction:column;align-items:center;gap:0.3rem;margin-top:1.5rem;font-family:var(--mono);font-size:0.72rem;letter-spacing:0.08em;color:var(--light);}
 .footer-qr img{width:84px;height:84px;image-rendering:pixelated;background:#fff;border:5px solid #fff;border-radius:6px;box-shadow:0 1px 8px rgba(0,0,0,0.08);}
 
 @media(max-width:640px){.nav{gap:1.4rem;}.universe-grid{grid-template-columns:1fr;}.signup-form{flex-direction:column;}.signup-form button{width:100%;}}
@@ -95,10 +143,10 @@ footer{border-top:1px solid var(--rule);padding:2.5rem 1.5rem;text-align:center;
 <body>
 
 <nav class="nav">
-  <a href="portfolio.html">Portfolio</a>
-  <a href="works.html">Works</a>
+  <a href="/portfolio.html">Portfolio</a>
+  <a href="/works.html">Works</a>
+  <a href="/songs.html">Songs</a>
   <a href="https://library.mike-wolf.com">Library</a>
-  <a href="songs.html">Songs</a>
   <a href="#contact">Say hello</a>
 </nav>
 
