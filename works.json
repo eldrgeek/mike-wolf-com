@@ -4,7 +4,7 @@
 "public": 210,
 "team_only": 614
 },
-"generated": "2026-12-25T09:35:34Z",
+"generated": "2026-12-26T14:24:05Z",
 "works": [
 {
 "date": "2026-12-22",
@@ -117,7 +117,7 @@
 "state": "live",
 "story": "A public gallery of the films, songs, pages and other pieces Mike Wolf and his AI team have made, refreshed every night.",
 "title": "Artifact Gallery",
-"updated": "2026-12-24",
+"updated": "2026-12-25",
 "url": "https://soma-artifact-gallery.netlify.app",
 "where": "Netlify"
 },
@@ -181,7 +181,7 @@
 "state": "down",
 "story": "A read-only public view of the Studio Lot, the spatial map of all of Mike's work, republished every hour; it probes down because the lot.mike-wolf.com DNS is still pending, and the same page is live at studio-lot.netlify.app.",
 "title": "Studio Lot",
-"updated": "2026-12-25",
+"updated": "2026-12-26",
 "url": "https://lot.mike-wolf.com",
 "where": "Netlify"
 },
@@ -1734,7 +1734,7 @@
 "state": "live",
 "story": "Mike Wolf's home on the web, where the website itself introduces him and shows what he has been making.",
 "title": "Mike Wolf's Website",
-"updated": "2026-12-24",
+"updated": "2026-12-25",
 "url": "https://mike-wolf.com",
 "where": "mike-wolf.com"
 },
