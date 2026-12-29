@@ -2,9 +2,9 @@
 "about": "Everything Mike Wolf and his AI team have made, wherever it lives. Built by _estate/bin/works from Netlify, GitHub, the estate changelog, the portfolio and Substack.",
 "counts": {
 "public": 210,
-"team_only": 619
+"team_only": 626
 },
-"generated": "2026-12-28T09:35:30Z",
+"generated": "2026-12-29T09:35:33Z",
 "works": [
 {
 "date": "2026-12-22",
@@ -117,7 +117,7 @@
 "state": "live",
 "story": "A public gallery of the films, songs, pages and other pieces Mike Wolf and his AI team have made, refreshed every night.",
 "title": "Artifact Gallery",
-"updated": "2026-12-27",
+"updated": "2026-12-28",
 "url": "https://soma-artifact-gallery.netlify.app",
 "where": "Netlify"
 },
@@ -181,7 +181,7 @@
 "state": "down",
 "story": "A read-only public view of the Studio Lot, the spatial map of all of Mike's work, republished every hour; it probes down because the lot.mike-wolf.com DNS is still pending, and the same page is live at studio-lot.netlify.app.",
 "title": "Studio Lot",
-"updated": "2026-12-28",
+"updated": "2026-12-29",
 "url": "https://lot.mike-wolf.com",
 "where": "Netlify"
 },
@@ -1618,7 +1618,8 @@
 "kind": "site",
 "project": "Other",
 "state": "down",
-"title": "Joyofinternet",
+"story": "Advocacy site for internet access as a right, not a luxury. Plain, direct, joyful.",
+"title": "Joy of Internet",
 "updated": "2026-09-05",
 "url": "https://joyofinternet.com",
 "where": "Netlify"
@@ -1733,7 +1734,7 @@
 "state": "live",
 "story": "Mike Wolf's home on the web, where the website itself introduces him and shows what he has been making.",
 "title": "Mike Wolf's Website",
-"updated": "2026-12-27",
+"updated": "2026-12-28",
 "url": "https://mike-wolf.com",
 "where": "mike-wolf.com"
 },
