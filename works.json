@@ -1,10 +1,10 @@
 {
 "about": "Everything Mike Wolf and his AI team have made, wherever it lives. Built by _estate/bin/works from Netlify, GitHub, the estate changelog, the portfolio and Substack.",
 "counts": {
-"public": 210,
-"team_only": 626
+"public": 209,
+"team_only": 635
 },
-"generated": "2026-12-29T09:35:33Z",
+"generated": "2026-12-30T09:35:29Z",
 "works": [
 {
 "date": "2026-12-22",
@@ -117,7 +117,7 @@
 "state": "live",
 "story": "A public gallery of the films, songs, pages and other pieces Mike Wolf and his AI team have made, refreshed every night.",
 "title": "Artifact Gallery",
-"updated": "2026-12-28",
+"updated": "2026-12-29",
 "url": "https://soma-artifact-gallery.netlify.app",
 "where": "Netlify"
 },
@@ -181,7 +181,7 @@
 "state": "down",
 "story": "A read-only public view of the Studio Lot, the spatial map of all of Mike's work, republished every hour; it probes down because the lot.mike-wolf.com DNS is still pending, and the same page is live at studio-lot.netlify.app.",
 "title": "Studio Lot",
-"updated": "2026-12-29",
+"updated": "2026-12-30",
 "url": "https://lot.mike-wolf.com",
 "where": "Netlify"
 },
@@ -1183,7 +1183,7 @@
 "makers": "Mike Wolf",
 "project": "Other",
 "state": "live",
-"story": "A test created by Google AI Studio.",
+"story": "A Google AI Studio app that turns a script into excitable British football commentary, spoken aloud.",
 "title": "Socker Screamer",
 "updated": "2026-07-06",
 "url": "https://github.com/eldrgeek/socker-screamer",
@@ -1455,19 +1455,6 @@
 "where": "GitHub"
 },
 {
-"date": "2026-06-05",
-"id": "github.com/eldrgeek/pulse-core",
-"kind": "code",
-"makers": "Mike Wolf",
-"project": "SOMA",
-"state": "live",
-"story": "The data store behind Mike's daily check-in app, and the source its morning summary reads.",
-"title": "Pulse Core",
-"updated": "2026-12-12",
-"url": "https://github.com/eldrgeek/pulse-core",
-"where": "GitHub"
-},
-{
 "chapters": 3,
 "date": "2026-06-04",
 "id": "soma-speech.netlify.app",
@@ -1734,7 +1721,7 @@
 "state": "live",
 "story": "Mike Wolf's home on the web, where the website itself introduces him and shows what he has been making.",
 "title": "Mike Wolf's Website",
-"updated": "2026-12-28",
+"updated": "2026-12-29",
 "url": "https://mike-wolf.com",
 "where": "mike-wolf.com"
 },
@@ -1914,7 +1901,7 @@
 "makers": "Mike Wolf",
 "project": "Other",
 "state": "live",
-"story": "A website",
+"story": "A 2025 web app for mock pet elections: nominate candidates for titles such as Mayor of the Dog Park, vote by ranked choice and share the results.",
 "title": "Pawletics",
 "updated": "2025-09-14",
 "url": "https://github.com/eldrgeek/Pawletics",
